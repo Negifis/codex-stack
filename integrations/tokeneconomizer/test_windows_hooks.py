@@ -8,7 +8,9 @@ from pathlib import Path
 import runpy
 import shutil
 import subprocess
+import sys
 import tempfile
+import time
 
 
 EVENTS = ("SessionStart", "UserPromptSubmit", "Stop", "SessionEnd")
@@ -31,10 +33,17 @@ def invoke(shell: str, command: str, payload: bytes, root: Path,
     if utf8_console:
         # A separate, invisible process keeps this code page change local to the test.
         command = "[Console]::InputEncoding = [System.Text.Encoding]::GetEncoding(65001)\n" + command
-    args = [shell, "-NoProfile", "-NonInteractive", "-Command", command]
+    ready = "[Console]::Error.WriteLine('SHELL_READY')\n"
+    args = [shell, "-NoProfile", "-NonInteractive", "-Command", ready + command]
     if not pipeline:
-        return subprocess.run(args, cwd=root, env=env, input=payload, capture_output=True,
-                              timeout=20, creationflags=flags)
+        try:
+            return subprocess.run(args, cwd=root, env=env, input=payload, capture_output=True,
+                                  timeout=20, creationflags=flags)
+        except subprocess.TimeoutExpired as failure:
+            started = b"SHELL_READY" in (failure.stderr or b"")
+            state = Path(env["TOKENECONOMIZER_HOME"])
+            raise RuntimeError(f"Timed out: shell ready={started}, state created={state.exists()}, "
+                               f"session saved={any(state.rglob('sessions/*.json'))}") from None
     with subprocess.Popen(args, cwd=root, env=env, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
                           stderr=subprocess.PIPE, creationflags=flags) as process:
         try:
@@ -56,17 +65,28 @@ def message(event: str, root: Path, transcript: Path) -> bytes:
 
 def exercise(shell: str, commands: dict[str, str], sandbox: Path, plugin: Path,
              pipeline: bool, utf8_console: bool) -> None:
-    keys = {"SYSTEMROOT", "SYSTEMDRIVE", "WINDIR", "COMSPEC", "PATH", "PATHEXT",
+    keys = {"SYSTEMROOT", "SYSTEMDRIVE", "WINDIR", "COMSPEC", "PATHEXT",
             "PROGRAMFILES", "PROGRAMFILES(X86)", "PROGRAMW6432", "PROGRAMDATA",
             "PROCESSOR_ARCHITECTURE", "NUMBER_OF_PROCESSORS"}
     env = {key: value for key, value in os.environ.items() if key.upper() in keys}
+    system = Path(os.environ["SystemRoot"])
+    search = [Path(shell).parent, Path(sys.executable).parent, system / "System32", system]
+    if git := shutil.which("git.exe"):
+        search.append(Path(git).parent)
+    env["PATH"] = os.pathsep.join(map(str, search))
     # Use the selected shell's built-in modules for Join-Path and Test-Path.
     # Never inherit a profile-specific module path from the interactive user.
     modules = Path(shell).parent / "Modules"
     if modules.is_dir():
         env["PSModulePath"] = str(modules)
-    for key in ("HOME", "USERPROFILE", "APPDATA", "LOCALAPPDATA", "TEMP", "TMP"):
-        env[key] = str(sandbox)
+    home = sandbox / "user"
+    app_data = home / "AppData"
+    local, roaming, temp = app_data / "Local", app_data / "Roaming", sandbox / "tmp"
+    for path in (local, roaming, temp):
+        path.mkdir(parents=True)
+    env.update(HOME=str(home), USERPROFILE=str(home), HOMEDRIVE=home.drive,
+               HOMEPATH=str(home)[len(home.drive):], APPDATA=str(roaming), LOCALAPPDATA=str(local),
+               TEMP=str(temp), TMP=str(temp))
     root = sandbox / "Рабочий каталог"
     root.mkdir()
     state = sandbox / "state"
@@ -79,11 +99,13 @@ def exercise(shell: str, commands: dict[str, str], sandbox: Path, plugin: Path,
     root_key = "CLAUDE_PLUGIN_ROOT" if pipeline else "PLUGIN_ROOT"
     env[root_key] = str(plugin)
     for event in EVENTS:
-        print(f"  {event}", flush=True)
+        print(f"  {event}", end=" ", flush=True)
+        started = time.monotonic()
         result = invoke(shell, commands[event], message(event, root, transcript), root, env,
                         pipeline, utf8_console)
         assert result.returncode == 0, (event, pipeline, result.stderr)
         assert isinstance(json.loads(result.stdout.decode("utf-8")), dict), (event, pipeline)
+        print(f"{time.monotonic() - started:.2f}s", flush=True)
         if event == "SessionStart":
             records = list(state.rglob(f"sessions/{SESSION}.json"))
             assert len(records) == 1, (event, pipeline, records)
