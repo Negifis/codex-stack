@@ -301,12 +301,12 @@
 | `copywriting` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `main` | [`90606af73c08`](https://github.com/coreyhaines31/marketingskills/commit/90606af73c0848bc7d86e011a2e305c83961e0b3) |
 | `cowork` | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | `main` | [`cda82fc85302`](https://github.com/anthropics/knowledge-work-plugins/commit/cda82fc853026cda5cfac488ea6d931cf5c89859) |
 | `drawio` | [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) | `main` | [`bb6b351ea78e`](https://github.com/Agents365-ai/drawio-skill/commit/bb6b351ea78e1ec8d97590050b3cd31cf2718df4) |
-| `drawio-mcp` | [jgraph/drawio-mcp](https://github.com/jgraph/drawio-mcp) | `main` | [`343eb86d3b56`](https://github.com/jgraph/drawio-mcp/commit/343eb86d3b5639ee9c37a9ce9dc63feec1797b28) |
+| `drawio-mcp` | [jgraph/drawio-mcp](https://github.com/jgraph/drawio-mcp) | `main` | [`3a79ca88975e`](https://github.com/jgraph/drawio-mcp/commit/3a79ca88975ed300d03af21346378689a992721d) |
 | `duckdb` | [motherduckdb/mcp-server-motherduck](https://github.com/motherduckdb/mcp-server-motherduck) | `main` | [`181ad176d099`](https://github.com/motherduckdb/mcp-server-motherduck/commit/181ad176d09993b10d6aa6073810a30fe12623db) |
 | `exa` | [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) | `main` | [`54f2e2d196b2`](https://github.com/exa-labs/exa-mcp-server/commit/54f2e2d196b21b4cfc6d6464aed220cdb7b16752) |
 | `geo` | [bytefer/geo-seo-codex](https://github.com/bytefer/geo-seo-codex) | `main` | [`23de8237b20a`](https://github.com/bytefer/geo-seo-codex/commit/23de8237b20abd9a8347a3aa02cd7807ff84b740) |
 | `gh` | [cli/cli](https://github.com/cli/cli) | `trunk` | [`c74e78b8edd6`](https://github.com/cli/cli/commit/c74e78b8edd6d50cc41e4db2be4865513e43ee9b) |
-| `git` | [git/git](https://github.com/git/git) | `master` | [`2b8f67cf0262`](https://github.com/git/git/commit/2b8f67cf026274450a444a363100d33b45040298) |
+| `git` | [git/git](https://github.com/git/git) | `master` | [`be38539fbd77`](https://github.com/git/git/commit/be38539fbd77a80afb21fa2096ac8d85c762a077) |
 | `gitlab` | [zereight/gitlab-mcp](https://github.com/zereight/gitlab-mcp) | `main` | [`1705065d6777`](https://github.com/zereight/gitlab-mcp/commit/1705065d67779608cb4f89a8bfe8fc837818f27c) |
 | `gitleaks` | [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) | `master` | [`5f6ec56cfa6f`](https://github.com/gitleaks/gitleaks/commit/5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c) |
 | `grafana` | [grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) | `main` | [`bcf087c4fed4`](https://github.com/grafana/mcp-grafana/commit/bcf087c4fed4e91889d76d81a54f5e70d4884b42) |

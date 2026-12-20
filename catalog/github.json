@@ -109,7 +109,7 @@
     "drawio-mcp": {
       "url": "https://github.com/jgraph/drawio-mcp",
       "branch": "main",
-      "observedHead": "343eb86d3b5639ee9c37a9ce9dc63feec1797b28"
+      "observedHead": "3a79ca88975ed300d03af21346378689a992721d"
     },
     "duckdb": {
       "url": "https://github.com/motherduckdb/mcp-server-motherduck",
@@ -134,7 +134,7 @@
     "git": {
       "url": "https://github.com/git/git",
       "branch": "master",
-      "observedHead": "2b8f67cf026274450a444a363100d33b45040298"
+      "observedHead": "be38539fbd77a80afb21fa2096ac8d85c762a077"
     },
     "gitlab": {
       "url": "https://github.com/zereight/gitlab-mcp",
