@@ -106,20 +106,20 @@
     "tokeneconomizer/hooks/codex-hooks.json": [
       [8, 2, [
         [8, 24, 68, "exit 0"],
-        [9, 31, 249, "& { $pluginRoot = if ($env:PLUGIN_ROOT) { $env:PLUGIN_ROOT } elseif ($env:CLAUDE_PLUGIN_ROOT) { $env:CLAUDE_PLUGIN_ROOT } else { throw 'TokenEconomizer plugin root is missing' }; $hook = Join-Path $pluginRoot 'scripts/te_bootstrap.py' -ErrorAction Stop; $python = __TOKENECONOMIZER_PYTHON__; if (-not (Test-Path -LiteralPath $python -PathType Leaf)) { throw 'TokenEconomizer Python interpreter is missing' }; $hookArgs = @('-I', '-S', '-B', '-u', '-X', 'utf8', $hook, 'hook', '--host', 'codex'); if ($MyInvocation.ExpectingInput) { $OutputEncoding = [Console]::InputEncoding; $input | & $python @hookArgs } else { & $python @hookArgs }; exit $LASTEXITCODE }"]
+        [9, 31, 249, "& { $pluginRoot = if ($env:PLUGIN_ROOT) { $env:PLUGIN_ROOT } elseif ($env:CLAUDE_PLUGIN_ROOT) { $env:CLAUDE_PLUGIN_ROOT } else { throw 'TokenEconomizer plugin root is missing' }; $hook = Join-Path $pluginRoot 'scripts/te_bootstrap.py' -ErrorAction Stop; $python = __TOKENECONOMIZER_PYTHON__; if (-not (Test-Path -LiteralPath $python -PathType Leaf)) { throw 'TokenEconomizer Python interpreter is missing' }; $hookArgs = @('-I', '-S', '-B', '-u', '-X', 'utf8', $hook, 'hook', '--host', 'codex'); if ($MyInvocation.ExpectingInput) { $sourceEncoding = [Console]::InputEncoding; $OutputEncoding = if ($sourceEncoding.CodePage -eq 65001) { [System.Text.UTF8Encoding]::new($false) } else { $sourceEncoding }; $input | & $python @hookArgs } else { & $python @hookArgs }; exit $LASTEXITCODE }"]
       ]],
       [20, 2, [
         [20, 24, 68, "exit 0"],
-        [21, 31, 249, "& { $pluginRoot = if ($env:PLUGIN_ROOT) { $env:PLUGIN_ROOT } elseif ($env:CLAUDE_PLUGIN_ROOT) { $env:CLAUDE_PLUGIN_ROOT } else { throw 'TokenEconomizer plugin root is missing' }; $hook = Join-Path $pluginRoot 'scripts/te_bootstrap.py' -ErrorAction Stop; $python = __TOKENECONOMIZER_PYTHON__; if (-not (Test-Path -LiteralPath $python -PathType Leaf)) { throw 'TokenEconomizer Python interpreter is missing' }; $hookArgs = @('-I', '-S', '-B', '-u', '-X', 'utf8', $hook, 'hook', '--host', 'codex'); if ($MyInvocation.ExpectingInput) { $OutputEncoding = [Console]::InputEncoding; $input | & $python @hookArgs } else { & $python @hookArgs }; exit $LASTEXITCODE }"]
+        [21, 31, 249, "& { $pluginRoot = if ($env:PLUGIN_ROOT) { $env:PLUGIN_ROOT } elseif ($env:CLAUDE_PLUGIN_ROOT) { $env:CLAUDE_PLUGIN_ROOT } else { throw 'TokenEconomizer plugin root is missing' }; $hook = Join-Path $pluginRoot 'scripts/te_bootstrap.py' -ErrorAction Stop; $python = __TOKENECONOMIZER_PYTHON__; if (-not (Test-Path -LiteralPath $python -PathType Leaf)) { throw 'TokenEconomizer Python interpreter is missing' }; $hookArgs = @('-I', '-S', '-B', '-u', '-X', 'utf8', $hook, 'hook', '--host', 'codex'); if ($MyInvocation.ExpectingInput) { $sourceEncoding = [Console]::InputEncoding; $OutputEncoding = if ($sourceEncoding.CodePage -eq 65001) { [System.Text.UTF8Encoding]::new($false) } else { $sourceEncoding }; $input | & $python @hookArgs } else { & $python @hookArgs }; exit $LASTEXITCODE }"]
       ]],
       [23, 12, []],
       [44, 2, [
         [44, 24, 68, "exit 0"],
-        [45, 31, 249, "& { $pluginRoot = if ($env:PLUGIN_ROOT) { $env:PLUGIN_ROOT } elseif ($env:CLAUDE_PLUGIN_ROOT) { $env:CLAUDE_PLUGIN_ROOT } else { throw 'TokenEconomizer plugin root is missing' }; $hook = Join-Path $pluginRoot 'scripts/te_bootstrap.py' -ErrorAction Stop; $python = __TOKENECONOMIZER_PYTHON__; if (-not (Test-Path -LiteralPath $python -PathType Leaf)) { throw 'TokenEconomizer Python interpreter is missing' }; $hookArgs = @('-I', '-S', '-B', '-u', '-X', 'utf8', $hook, 'hook', '--host', 'codex'); if ($MyInvocation.ExpectingInput) { $OutputEncoding = [Console]::InputEncoding; $input | & $python @hookArgs } else { & $python @hookArgs }; exit $LASTEXITCODE }"]
+        [45, 31, 249, "& { $pluginRoot = if ($env:PLUGIN_ROOT) { $env:PLUGIN_ROOT } elseif ($env:CLAUDE_PLUGIN_ROOT) { $env:CLAUDE_PLUGIN_ROOT } else { throw 'TokenEconomizer plugin root is missing' }; $hook = Join-Path $pluginRoot 'scripts/te_bootstrap.py' -ErrorAction Stop; $python = __TOKENECONOMIZER_PYTHON__; if (-not (Test-Path -LiteralPath $python -PathType Leaf)) { throw 'TokenEconomizer Python interpreter is missing' }; $hookArgs = @('-I', '-S', '-B', '-u', '-X', 'utf8', $hook, 'hook', '--host', 'codex'); if ($MyInvocation.ExpectingInput) { $sourceEncoding = [Console]::InputEncoding; $OutputEncoding = if ($sourceEncoding.CodePage -eq 65001) { [System.Text.UTF8Encoding]::new($false) } else { $sourceEncoding }; $input | & $python @hookArgs } else { & $python @hookArgs }; exit $LASTEXITCODE }"]
       ]],
       [56, 2, [
         [56, 24, 68, "exit 0"],
-        [57, 31, 249, "& { $pluginRoot = if ($env:PLUGIN_ROOT) { $env:PLUGIN_ROOT } elseif ($env:CLAUDE_PLUGIN_ROOT) { $env:CLAUDE_PLUGIN_ROOT } else { throw 'TokenEconomizer plugin root is missing' }; $hook = Join-Path $pluginRoot 'scripts/te_bootstrap.py' -ErrorAction Stop; $python = __TOKENECONOMIZER_PYTHON__; if (-not (Test-Path -LiteralPath $python -PathType Leaf)) { throw 'TokenEconomizer Python interpreter is missing' }; $hookArgs = @('-I', '-S', '-B', '-u', '-X', 'utf8', $hook, 'hook', '--host', 'codex'); if ($MyInvocation.ExpectingInput) { $OutputEncoding = [Console]::InputEncoding; $input | & $python @hookArgs } else { & $python @hookArgs }; exit $LASTEXITCODE }"]
+        [57, 31, 249, "& { $pluginRoot = if ($env:PLUGIN_ROOT) { $env:PLUGIN_ROOT } elseif ($env:CLAUDE_PLUGIN_ROOT) { $env:CLAUDE_PLUGIN_ROOT } else { throw 'TokenEconomizer plugin root is missing' }; $hook = Join-Path $pluginRoot 'scripts/te_bootstrap.py' -ErrorAction Stop; $python = __TOKENECONOMIZER_PYTHON__; if (-not (Test-Path -LiteralPath $python -PathType Leaf)) { throw 'TokenEconomizer Python interpreter is missing' }; $hookArgs = @('-I', '-S', '-B', '-u', '-X', 'utf8', $hook, 'hook', '--host', 'codex'); if ($MyInvocation.ExpectingInput) { $sourceEncoding = [Console]::InputEncoding; $OutputEncoding = if ($sourceEncoding.CodePage -eq 65001) { [System.Text.UTF8Encoding]::new($false) } else { $sourceEncoding }; $input | & $python @hookArgs } else { & $python @hookArgs }; exit $LASTEXITCODE }"]
       ]]
     ],
     "tokeneconomizer/lib/tokeneconomizer/microskills/envfacts.py": [
@@ -293,6 +293,9 @@
         "    if host.name == \"codex\" and (host.is_subagent(payload)",
         "                                  or not host.safe_session_id(host.session_id(payload))):",
         37
+      ]],
+      [79, 1, [
+        [79, 38, 0, "-sig"]
       ]]
     ],
     "tokeneconomizer/lib/tokeneconomizer/plugin/hosts.py": [

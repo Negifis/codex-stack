@@ -72,9 +72,12 @@ def powershell_command(script, action):
         return "'" + escaped + "'"
 
     # ReadLine can decode UTF-8 bytes with the console's OEM code page. Use that
-    # same encoding on the scoped native pipe, leaving the global console alone.
+    # same code page on the scoped native pipe, leaving the global console alone.
+    # Windows PowerShell can prepend *two* BOMs with the console's UTF-8 object.
     invoke = f"& {literal(sys.executable)} -I -S -B -X utf8 {literal(script)} {action}"
-    return ("& { if ($MyInvocation.ExpectingInput) { $OutputEncoding = [Console]::InputEncoding; "
+    return ("& { if ($MyInvocation.ExpectingInput) { "
+            "$OutputEncoding = if ([Console]::InputEncoding.CodePage -eq 65001) "
+            "{ [Text.UTF8Encoding]::new($false) } else { [Console]::InputEncoding }; "
             f"$input | {invoke} }} else {{ {invoke} }} }}")
 
 

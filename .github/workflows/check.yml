@@ -40,3 +40,5 @@ jobs:
           python -I -S -B integrations/tokeneconomizer/materialize.py --verify $market
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           python -I -S -B integrations/tokeneconomizer/test_windows_hooks.py $market
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          python -I -S -B integrations/tokeneconomizer/test_windows_hooks.py $market --shell powershell.exe

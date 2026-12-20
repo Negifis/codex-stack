@@ -15,14 +15,15 @@ any checkout. On Windows, use PowerShell 7 and paths without percent signs,
 exclamation marks or double quotes. The Windows override accepts JSON from
 standard input both directly and via the [Codex PowerShell pipeline](https://github.com/openai/codex/blob/rust-v0.179.0/codex-rs/core/src/hook_environment_executor.rs#L256-L272).
 The generic Windows command supports the cmd.exe fallback. The override uses
-the input code page for its native pipe within a script block, leaving the
-console's global settings alone. The Windows tests exercise both PowerShell 7
+the input code page for its native pipe within a script block. It selects
+BOM-free UTF-8 for code page 65001 and leaves the global console settings alone.
+The Windows tests exercise both PowerShell 7
 and Windows PowerShell 5.1 with a UTF-8 project path and receipt.
 
 On some Windows code pages, including CP932, the host can lose part of a
 UTF-8 message before the hook receives it. An exit code of zero then does
 not guarantee the note was stored. In a separate PowerShell console run
-`chcp.com 65001`, then `python -B -m unittest discover -s integrations/notebooklm -k generated_command`
+`chcp.com 65001`, then `python -B -m unittest discover -s integrations/notebooklm`
 from this checkout. Launch Codex from that console and check a sample
 non-ASCII note using `recall` before relying on these hooks. A desktop host
 can have its own encoding. Check it independently.

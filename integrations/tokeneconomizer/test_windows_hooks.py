@@ -15,7 +15,7 @@ SESSION = "00000000-0000-4000-8000-000000000001"
 
 
 def invoke(shell: str, command: str, payload: bytes, root: Path,
-           env: dict[str, str], pipeline: bool) -> subprocess.CompletedProcess:
+           env: dict[str, str], pipeline: bool, utf8_console: bool) -> subprocess.CompletedProcess:
     if pipeline:
         # Codex 0.179.0 EnvironmentCommandExecutor, with stdin left open.
         command = (
@@ -25,12 +25,17 @@ def invoke(shell: str, command: str, payload: bytes, root: Path,
             "if ($LASTEXITCODE) { exit $LASTEXITCODE }\n"
             "exit 1"
         )
+    flags = 0
+    if utf8_console:
+        # A separate, invisible process keeps this code page change local to the test.
+        command = "[Console]::InputEncoding = [System.Text.Encoding]::GetEncoding(65001)\n" + command
+        flags = subprocess.CREATE_NO_WINDOW
     args = [shell, "-NoProfile", "-NonInteractive", "-Command", command]
     if not pipeline:
         return subprocess.run(args, cwd=root, env=env, input=payload, capture_output=True,
-                              timeout=20)
+                              timeout=20, creationflags=flags)
     with subprocess.Popen(args, cwd=root, env=env, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
-                          stderr=subprocess.PIPE) as process:
+                          stderr=subprocess.PIPE, creationflags=flags) as process:
         try:
             process.stdin.write(payload)
             process.stdin.flush()
@@ -49,7 +54,7 @@ def message(event: str, root: Path, transcript: Path) -> bytes:
 
 
 def exercise(shell: str, commands: dict[str, str], sandbox: Path, plugin: Path,
-             pipeline: bool) -> None:
+             pipeline: bool, utf8_console: bool) -> None:
     keys = {"SYSTEMROOT", "WINDIR", "COMSPEC", "PATH", "PATHEXT"}
     env = {key: value for key, value in os.environ.items() if key.upper() in keys}
     for key in ("HOME", "USERPROFILE", "APPDATA", "LOCALAPPDATA", "TEMP", "TMP"):
@@ -66,9 +71,10 @@ def exercise(shell: str, commands: dict[str, str], sandbox: Path, plugin: Path,
     root_key = "CLAUDE_PLUGIN_ROOT" if pipeline else "PLUGIN_ROOT"
     env[root_key] = str(plugin)
     for event in EVENTS:
-        result = invoke(shell, commands[event], message(event, root, transcript), root, env, pipeline)
+        result = invoke(shell, commands[event], message(event, root, transcript), root, env,
+                        pipeline, utf8_console)
         assert result.returncode == 0, (event, pipeline, result.stderr)
-        assert isinstance(json.loads(result.stdout), dict), (event, pipeline)
+        assert isinstance(json.loads(result.stdout.decode("utf-8")), dict), (event, pipeline)
         if event == "SessionStart":
             records = list(state.rglob(f"sessions/{SESSION}.json"))
             assert len(records) == 1, (event, pipeline, records)
@@ -77,13 +83,13 @@ def exercise(shell: str, commands: dict[str, str], sandbox: Path, plugin: Path,
     start = commands["SessionStart"]
     payload = message("SessionStart", root, transcript)
     del env[root_key]
-    missing = invoke(shell, start, payload, root, env, pipeline)
+    missing = invoke(shell, start, payload, root, env, pipeline, utf8_console)
     assert missing.returncode != 0 and b"plugin root is missing" in missing.stderr
     failing = sandbox / "failing plugin"
     (failing / "scripts").mkdir(parents=True)
     (failing / "scripts" / "te_bootstrap.py").write_text("raise SystemExit(2)\n", encoding="utf-8")
     env[root_key] = str(failing)
-    assert invoke(shell, start, payload, root, env, pipeline).returncode == 2
+    assert invoke(shell, start, payload, root, env, pipeline, utf8_console).returncode == 2
 
 
 def main() -> None:
@@ -102,11 +108,13 @@ def main() -> None:
     hooks = json.loads(hook_file.read_bytes())["hooks"]
     assert set(hooks) == set(EVENTS)
     commands = {event: hooks[event][0]["hooks"][0]["commandWindows"] for event in EVENTS}
-    for pipeline in (False, True):
-        with tempfile.TemporaryDirectory(prefix="te-smoke-", dir=args.scratch) as temporary:
-            exercise(args.shell, commands, Path(temporary).resolve(), plugin, pipeline)
-        transport = "one-line pipeline" if pipeline else "direct stdin"
-        print(f"{transport}: four hooks, UTF-8 session path, missing root and exit status passed")
+    for utf8_console in (False, True):
+        encoding = "CP65001" if utf8_console else "default console encoding"
+        for pipeline in (False, True):
+            with tempfile.TemporaryDirectory(prefix="te-smoke-", dir=args.scratch) as temporary:
+                exercise(args.shell, commands, Path(temporary).resolve(), plugin, pipeline, utf8_console)
+            transport = "one-line pipeline" if pipeline else "direct stdin"
+            print(f"{transport} ({encoding}): four hooks, UTF-8 session path, missing root and exit status passed")
 
 
 if __name__ == "__main__":

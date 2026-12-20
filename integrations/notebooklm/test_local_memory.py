@@ -101,14 +101,36 @@ class LocalMemoryTest(unittest.TestCase):
                     payload["last_assistant_message"] = f"[memory-capsule] {note} {index}"
                 result = subprocess.run(argv, cwd=nested, input=(json.dumps(payload, ensure_ascii=False) + "\n").encode(),
                                         capture_output=True, timeout=8)
-                self.assertEqual(result.returncode, 0, result.stderr.decode(errors="replace"))
+                route = f"{event} via {argv[0] if isinstance(argv, list) else 'cmd.exe'}, case {index}"
+                self.assertEqual(result.returncode, 0, route + ": " + result.stderr.decode(errors="replace"))
                 output = json.loads(result.stdout)
                 if event == "SessionStart":
-                    self.assertIn("recall", output["hookSpecificOutput"]["additionalContext"])
+                    self.assertIn("recall", output["hookSpecificOutput"]["additionalContext"], route)
                 else:
                     self.assertEqual(output, {})
         self.assertCountEqual([item["capsule"] for item in self.recall("receipt")],
                               [f"{note} {index}" for index in range(len(shells))])
+
+    @unittest.skipUnless(os.name == "nt", "Windows PowerShell input encoding")
+    def test_utf8_console_pipeline_keeps_unicode_receipts(self):
+        self.register()
+        config = json.loads((self.profile / "hooks.json").read_text(encoding="utf-8"))
+        command = config["hooks"]["Stop"][0]["hooks"][0]["commandWindows"]
+        for executable in ("powershell.exe", "pwsh.exe"):
+            with self.subTest(shell=executable):
+                note = f"receipt {executable} — Пример 日本語 😀"
+                payload = {"hook_event_name": "Stop", "stop_hook_active": False, "cwd": str(self.project),
+                           "last_assistant_message": "[memory-capsule] " + note}
+                script = ("[Console]::InputEncoding = [Text.Encoding]::GetEncoding(65001)\n"
+                          "[Console]::In.ReadLine() | " + command)
+                result = subprocess.run(
+                    [executable, "-NoProfile", "-NonInteractive", "-Command", script],
+                    input=(json.dumps(payload, ensure_ascii=False) + "\n").encode("utf-8"),
+                    cwd=self.project, creationflags=subprocess.CREATE_NO_WINDOW,
+                    capture_output=True, timeout=8, check=True,
+                )
+                self.assertEqual(json.loads(result.stdout), {})
+                self.assertIn(note, [item["capsule"] for item in self.recall("receipt")])
 
     def test_clean_profile_is_inert_and_does_not_create_state(self):
         self.assertEqual(self.stop("[memory-capsule] no registration"), {})
