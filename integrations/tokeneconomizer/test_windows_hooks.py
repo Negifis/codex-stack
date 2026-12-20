@@ -35,22 +35,32 @@ def invoke(shell: str, command: str, payload: bytes, root: Path,
         command = "[Console]::InputEncoding = [System.Text.Encoding]::GetEncoding(65001)\n" + command
     ready = "[Console]::Error.WriteLine('SHELL_READY')\n"
     args = [shell, "-NoProfile", "-NonInteractive", "-Command", ready + command]
-    if not pipeline:
-        try:
-            return subprocess.run(args, cwd=root, env=env, input=payload, capture_output=True,
-                                  timeout=20, creationflags=flags)
-        except subprocess.TimeoutExpired as failure:
-            started = b"SHELL_READY" in (failure.stderr or b"")
-            state = Path(env["TOKENECONOMIZER_HOME"])
-            raise RuntimeError(f"Timed out: shell ready={started}, state created={state.exists()}, "
-                               f"session saved={any(state.rglob('sessions/*.json'))}") from None
     with subprocess.Popen(args, cwd=root, env=env, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
                           stderr=subprocess.PIPE, creationflags=flags) as process:
+        # Drain both output pipes concurrently. A second writer keeps stdin
+        # open as in the exec server even after communicate sends the line.
+        writer = os.dup(process.stdin.fileno()) if pipeline else None
         try:
-            process.stdin.write(payload)
-            process.stdin.flush()
-            status = process.wait(timeout=20)
-            return subprocess.CompletedProcess(args, status, process.stdout.read(), process.stderr.read())
+            try:
+                out, err = process.communicate(payload, timeout=20)
+            finally:
+                if writer is not None:
+                    os.close(writer)
+            return subprocess.CompletedProcess(args, process.returncode, out, err)
+        except subprocess.TimeoutExpired:
+            # Give a stalled child a chance to release its working directory
+            # on EOF. This is a failure even if it exits cleanly afterwards.
+            try:
+                _, err = process.communicate(timeout=3)
+                released = True
+            except subprocess.TimeoutExpired:
+                process.kill()
+                _, err = process.communicate(timeout=5)
+                released = False
+            state = Path(env["TOKENECONOMIZER_HOME"])
+            raise RuntimeError(f"Timed out: pipeline={pipeline}, shell ready={b'SHELL_READY' in err}, "
+                               f"released on cleanup={released}, state created={state.exists()}, "
+                               f"session saved={any(state.rglob('sessions/*.json'))}") from None
         finally:
             if process.poll() is None:
                 process.kill()
@@ -115,13 +125,18 @@ def exercise(shell: str, commands: dict[str, str], sandbox: Path, plugin: Path,
     del env[root_key]
     missing = invoke(shell, start, payload, root, env, pipeline, utf8_console)
     assert missing.returncode != 0 and b"plugin root is missing" in missing.stderr
-    failing = sandbox / "failing plugin"
+    failing = sandbox / "test plugin & $value (с пробелами) '"
     (failing / "scripts").mkdir(parents=True)
-    # A missing script also exits with 2. Use a distinct status to prove Python
-    # reached this specific script, even when PowerShell cannot load modules.
-    (failing / "scripts" / "te_bootstrap.py").write_text("raise SystemExit(37)\n", encoding="utf-8")
+    # Read to EOF and echo the complete synthetic request. A missing script
+    # exits with 2, so use a distinctive status to prove this script ran.
+    (failing / "scripts" / "te_bootstrap.py").write_text(
+        "import json, sys\n"
+        "assert sys.argv[1:] == ['hook', '--host', 'codex']\n"
+        "print(json.dumps(json.loads(sys.stdin.buffer.read()), ensure_ascii=True))\n"
+        "raise SystemExit(37)\n", encoding="utf-8")
     env[root_key] = str(failing)
-    assert invoke(shell, start, payload, root, env, pipeline, utf8_console).returncode == 37
+    echoed = invoke(shell, start, payload, root, env, pipeline, utf8_console)
+    assert echoed.returncode == 37 and json.loads(echoed.stdout) == json.loads(payload)
     if not pipeline and not utf8_console:
         standalone = "$PSModuleAutoLoadingPreference = 'None'\n" + start
         assert invoke(shell, standalone, payload, root, env, False, False).returncode == 37

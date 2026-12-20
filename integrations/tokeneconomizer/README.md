@@ -82,11 +82,13 @@ It checks that a transcript path containing Unicode survives both transports,
 that a missing plugin root fails, and that Python's exit status passes through.
 It covers the default console encoding and sets code page 65001 in a separate,
 hidden process to test UTF-8 consoles.
-For piped input the command uses the console reader's encoding for the handoff
-to Python within the hook invocation. It selects BOM-free encoding for UTF-8,
-and the hook accepts a single byte order mark on input for Windows PowerShell
-compatibility. The environment pipeline depends on PowerShell being able to
-read and return those bytes without loss.
+For piped input the command starts Python with its own standard input stream.
+It writes the single JSON line using the original console reader's encoding
+and closes the stream so Python sees EOF while Codex's pipe stays open. It
+forwards stdout, stderr and the Python exit status. Windows PowerShell's .NET
+Framework can insert a single byte order mark when opening a UTF-8 stream,
+which the hook accepts. The environment pipeline depends on PowerShell being
+able to read and return those bytes without loss.
 In particular, CP932 can lose UTF-8 bytes before the hook starts. In a
 separate PowerShell console try `chcp.com 65001`, repeat the smoke check
 above and start Codex from the same console. Check non-ASCII paths in the
