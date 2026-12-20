@@ -73,8 +73,9 @@ python -I -S -B integrations/tokeneconomizer/test_windows_hooks.py $marketplace
 
 The smoke check starts PowerShell 7 with temporary state. To exercise Windows
 PowerShell 5.1, repeat the command with `--shell powershell.exe`. Both variants
-use a [hidden process as in Codex](https://github.com/openai/codex/blob/rust-v0.179.0/codex-rs/hooks/src/engine/command_runner.rs#L523-L530)
-and the selected shell's own modules. The check runs each of the
+use a [hidden process as in Codex](https://github.com/openai/codex/blob/rust-v0.179.0/codex-rs/hooks/src/engine/command_runner.rs#L523-L530).
+The Windows commands resolve paths and check the Python executable through
+.NET, so these steps work with module autoload disabled. The check runs each of the
 four registered commands with direct stdin and with the
 [Codex 0.179.0 environment pipeline](https://github.com/openai/codex/blob/rust-v0.179.0/codex-rs/core/src/hook_environment_executor.rs#L255-L272).
 It checks that a transcript path containing Unicode survives both transports,

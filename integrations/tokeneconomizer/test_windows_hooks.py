@@ -74,7 +74,6 @@ def exercise(shell: str, commands: dict[str, str], sandbox: Path, plugin: Path,
     if git := shutil.which("git.exe"):
         search.append(Path(git).parent)
     env["PATH"] = os.pathsep.join(map(str, search))
-    # Use the selected shell's built-in modules for Join-Path and Test-Path.
     # Never inherit a profile-specific module path from the interactive user.
     modules = Path(shell).parent / "Modules"
     if modules.is_dir():
@@ -118,9 +117,14 @@ def exercise(shell: str, commands: dict[str, str], sandbox: Path, plugin: Path,
     assert missing.returncode != 0 and b"plugin root is missing" in missing.stderr
     failing = sandbox / "failing plugin"
     (failing / "scripts").mkdir(parents=True)
-    (failing / "scripts" / "te_bootstrap.py").write_text("raise SystemExit(2)\n", encoding="utf-8")
+    # A missing script also exits with 2. Use a distinct status to prove Python
+    # reached this specific script, even when PowerShell cannot load modules.
+    (failing / "scripts" / "te_bootstrap.py").write_text("raise SystemExit(37)\n", encoding="utf-8")
     env[root_key] = str(failing)
-    assert invoke(shell, start, payload, root, env, pipeline, utf8_console).returncode == 2
+    assert invoke(shell, start, payload, root, env, pipeline, utf8_console).returncode == 37
+    if not pipeline and not utf8_console:
+        standalone = "$PSModuleAutoLoadingPreference = 'None'\n" + start
+        assert invoke(shell, standalone, payload, root, env, False, False).returncode == 37
 
 
 def main() -> None:
