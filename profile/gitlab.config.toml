@@ -1,0 +1,5 @@
+# A local GitLab URL must be supplied at install time to enable this profile.
+[mcp_servers.gitlab]
+url = "https://gitlab.example.invalid/api/v4/mcp"
+bearer_token_env_var = "GITLAB_MCP_TOKEN"
+enabled = false

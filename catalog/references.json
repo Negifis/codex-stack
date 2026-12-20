@@ -1,0 +1,435 @@
+{
+  "ad-angles": {
+    "source": "marketing",
+    "entry": "skills/ads/ad-angles/SKILL.md",
+    "docs": {
+      "skills/ads/ad-angles/SKILL.md": "483871a3069804fa602c0d1ae96e927f7c8e4d74e87088d14c909d0f62152bc8"
+    }
+  },
+  "ad-campaign-analyzer": {
+    "source": "marketing",
+    "entry": "skills/ads/ad-campaign-analyzer/SKILL.md",
+    "docs": {
+      "skills/ads/ad-campaign-analyzer/SKILL.md": "d54ec2d1e5a1891a5144d378442e1248a123eebc5279a8231c58ed3182002232"
+    }
+  },
+  "ad-creative": {
+    "source": "marketing",
+    "entry": "skills/ads/ad-creative/SKILL.md",
+    "docs": {
+      "skills/ads/ad-creative/SKILL.md": "e2adef49a80025d0c413cf66ea25f67af2c705784d82cbe03f3d9df19abd1d94"
+    }
+  },
+  "amo-crm-api": {
+    "source": "amo-crm",
+    "entry": "SKILL.md",
+    "docs": {
+      "SKILL.md": "07fab944d5bbbda09f2fe9a0cd4ec7e6bf5c4c5f1dc081a6066253b66acd73e8"
+    }
+  },
+  "anti-ai-rhetoric": {
+    "source": "anti-ai-rhetoric",
+    "entry": "README.md",
+    "docs": {
+      "README.md": "01cb0842138a15b2ba0073f9c8af0486741c5c0bc8e7aedcd91d289324381d65"
+    }
+  },
+  "avoid-ai-writing": {
+    "source": "avoid-ai-writing",
+    "entry": "SKILL.md",
+    "docs": {
+      "SKILL.md": "a7b2bcd5068c9f7b6f0686084c35e794f5e25490204ae2766f03c901902e2c7c"
+    }
+  },
+  "channel-discovery": {
+    "source": "marketing",
+    "entry": "skills/research/channel-discovery/SKILL.md",
+    "docs": {
+      "skills/research/channel-discovery/SKILL.md": "e28f4b670558f29de40b891b26dd61e4b92cbee9c20e1a6aa4a281ebdfd2a302"
+    }
+  },
+  "community-discovery": {
+    "source": "marketing",
+    "entry": "skills/research/community-discovery/SKILL.md",
+    "docs": {
+      "skills/research/community-discovery/SKILL.md": "3f82df166e9a421c0210e57dbf630bedc754f3e83cf0833bd479946bc0dd8c84"
+    }
+  },
+  "competitor-content-analysis": {
+    "source": "marketing",
+    "entry": "skills/research/competitor-content-analysis/SKILL.md",
+    "docs": {
+      "skills/research/competitor-content-analysis/SKILL.md": "11968e4f0b615dbfd597b57bdb249f115bfdf37d8193d6fbb61b3bc229e6c412"
+    }
+  },
+  "competitor-discovery": {
+    "source": "marketing",
+    "entry": "skills/research/competitor-discovery/SKILL.md",
+    "docs": {
+      "skills/research/competitor-discovery/SKILL.md": "a13c2361ab1f7a6d2e8200656f003e140d496b4ce97a6efa1d028983a992b01b"
+    }
+  },
+  "competitor-keyword-analysis": {
+    "source": "marketing",
+    "entry": "skills/research/competitor-keyword-analysis/SKILL.md",
+    "docs": {
+      "skills/research/competitor-keyword-analysis/SKILL.md": "176c2c8766a69277c10214199595a2b7b1de6980c35fd3c4490780623f747ead"
+    }
+  },
+  "competitor-landscape": {
+    "source": "marketing",
+    "entry": "skills/research/competitor-landscape/SKILL.md",
+    "docs": {
+      "skills/research/competitor-landscape/SKILL.md": "35fc1ba4a774d58055ccf8732788137817ccaee4c2b9dff4579a2753a4a7a501"
+    }
+  },
+  "competitor-site-analysis": {
+    "source": "marketing",
+    "entry": "skills/research/competitor-site-analysis/SKILL.md",
+    "docs": {
+      "skills/research/competitor-site-analysis/SKILL.md": "0fe41be915a47aa04b99f574fd68c41c4578264049e7ab236671950b2d0b5e1c"
+    }
+  },
+  "content-repurposer": {
+    "source": "marketing",
+    "entry": "skills/content/content-repurposer/SKILL.md",
+    "docs": {
+      "skills/content/content-repurposer/SKILL.md": "85f42d81b5da876d42d5572c50cf1589834b85a0e70dbbb56c29981c4beba927"
+    }
+  },
+  "content-strategy": {
+    "source": "marketing",
+    "entry": "skills/content/content-strategy/SKILL.md",
+    "docs": {
+      "skills/content/content-strategy/SKILL.md": "e1b95a400ce978cc0936a840eee91c69294654e5b56e748c156534478890f1c2"
+    }
+  },
+  "conversion-audit": {
+    "source": "marketing",
+    "entry": "skills/conversion/conversion-audit/SKILL.md",
+    "docs": {
+      "skills/conversion/conversion-audit/SKILL.md": "9a2da49bfdb13d25d9a5e43f0cc135c4f2e3b798ddd9120921c135cf4e75d2b6"
+    }
+  },
+  "copywriting": {
+    "source": "copywriting",
+    "entry": "skills/copywriting/SKILL.md",
+    "docs": {
+      "skills/copywriting/SKILL.md": "209ca5af0bd4ee9564167ceb2d7e30f7a04da9da5a95c6f533a664469475a3c1",
+      "skills/copywriting/references/ai-tells.md": "42b841f27084ffcb6bcb770e4a2d5efd614fe7987842725404d10fcbbceea903",
+      "skills/copywriting/references/copy-frameworks.md": "d5c15516c71cbd0cd5e5adc0d0ebb64b78b1b425281c3c7a1f08bbb4af54a6bf",
+      "skills/copywriting/references/natural-transitions.md": "9bd61b0de5be2c4de4ce130c68236b4f290b12737823827a458bb2b4c8584683"
+    }
+  },
+  "cowork-design-handoff": {
+    "source": "cowork",
+    "entry": "design/skills/design-handoff/SKILL.md",
+    "docs": {
+      "design/skills/design-handoff/SKILL.md": "38f1efc807928030654218443ad07f6a37ac82de6b4d627a03113a3568d787b7"
+    }
+  },
+  "cowork-research-synthesis": {
+    "source": "cowork",
+    "entry": "design/skills/research-synthesis/SKILL.md",
+    "docs": {
+      "design/skills/research-synthesis/SKILL.md": "40048615dc81fc8b9b06104769498214d61a35ae4518a0995a12bbbd0ab945a1"
+    }
+  },
+  "cowork-user-research": {
+    "source": "cowork",
+    "entry": "design/skills/user-research/SKILL.md",
+    "docs": {
+      "design/skills/user-research/SKILL.md": "fa18fc13d0f44aa869102962ef9466417ade726d659465195a40fbcf08cee156"
+    }
+  },
+  "drawio-skill": {
+    "source": "drawio",
+    "entry": "skills/drawio-skill/SKILL.md",
+    "docs": {
+      "skills/drawio-skill/SKILL.md": "9bdcd18dfb1fe6698fabb13c9760c58c8a2a54e784d07737b2fc0d59855d4eda",
+      "skills/drawio-skill/references/autolayout.md": "9ef4a79fc4bc4d1f6b0628707a5e40104d04a7837ce905176e6e471496d538c7",
+      "skills/drawio-skill/references/ci-gate.md": "4aff775b72567c0325b467805e9108187fa9e38c4df339c84a100028f3e65c50",
+      "skills/drawio-skill/references/cookbook.md": "c85e1373b685d4ed3ecdec115649da1f38de0ed7abce5ccbc15be2ca75d5ca59",
+      "skills/drawio-skill/references/databricks.md": "aa47283c8c875305569bcca8f83649912c7f8e8ceefef723220fdc139531c8c9",
+      "skills/drawio-skill/references/derasterize.md": "a4efd3152ba340299a92ae599d936fd07296d725a1a86efc79ed9a7b25754bb8",
+      "skills/drawio-skill/references/diagram-ir.md": "3a12b71703f1631b0cf6cfc5fb0faf46534a7f9382e1e5d26eecbcde685232d8",
+      "skills/drawio-skill/references/diagram-types.md": "958b6d0ab59b2731b6fb9d567a95d8c8cde596cddad18d5242304d916a78f7e1",
+      "skills/drawio-skill/references/live-infra.md": "87d92e8b8ae259a1433764f349ff8f8dd1f7991dba5d4c55198fb9fa1706580a",
+      "skills/drawio-skill/references/mcp.md": "f0c5463d653e734cbec1670a7cb82a58250b691335721f418c4cf6a424a8280a",
+      "skills/drawio-skill/references/mermaid-authoring.md": "b44d45322be91ee3b32da2badaa8ff53e6951350185bb71f7fb8f48ac9120b96",
+      "skills/drawio-skill/references/pr-bot.md": "c34a85d91ec4e5b79d7bfb42b725ae9f15435f1f2dc67b98f6d0523ada294d6f",
+      "skills/drawio-skill/references/security.md": "35f2072dcf1a01ead5dd72c971ac74bfc89a6c174667586bce495023070faa0e",
+      "skills/drawio-skill/references/semantic-workflows.md": "40a4130d1452bd49fea43bc04e16f646bf61c87ff9939487bf49f8abb20dbc01",
+      "skills/drawio-skill/references/shapes.md": "b696df00bb4d74afb93670adf0e58acd6e0eb5cf8145e40994851ec052a18c23",
+      "skills/drawio-skill/references/style-extraction.md": "9dfba198a0e0f610e2fdaecff29aa380984ba03c67d5a02c86b75106c95de2a0",
+      "skills/drawio-skill/references/style-presets.md": "b40f2dfd2cd21e244a9769d05b597d96dd2135518bea9478aa15d08616d848c6",
+      "skills/drawio-skill/references/toolbox.md": "261615c4b009c6cfcfe74d03756590fe74f0fb54e087135148eb51b9aa63ba7a",
+      "skills/drawio-skill/references/troubleshooting.md": "d88f7141a5a42d808e1f962bc4f2663068d42b53dac3b6d5016176eb7efe43d0",
+      "skills/drawio-skill/references/tubemap.md": "654db7cc5f5c757a28e0b64060e3c78880fa11045944810150af1770cd8107c1",
+      "skills/drawio-skill/references/xml-authoring.md": "9733296f91e687266fd5af7be30f9df3fa7eb86a81d4046d9aa68f36c809569e"
+    }
+  },
+  "hatch-pet": {
+    "source": "openai-skills",
+    "entry": "skills/.curated/hatch-pet/SKILL.md",
+    "docs": {
+      "skills/.curated/hatch-pet/SKILL.md": "7ab0f01e8561085d1b494a6ca74abed766c655da8ec98284fb38a362c19d6871",
+      "skills/.curated/hatch-pet/references/animation-rows.md": "5bdbb5693334a447128ed74af41981212d746bcbc21452671c21bdae8a39492f",
+      "skills/.curated/hatch-pet/references/codex-pet-contract.md": "ce9a9d2cef4d9cdb16c3ae53c106681d98b8ae3919a56fe74323f6f88a06f90d",
+      "skills/.curated/hatch-pet/references/qa-rubric.md": "f2eab6f7fb85dcde5c9d7ba1a7a4b0e371ab95aa61ca8cd7783cca67275a5cc7"
+    }
+  },
+  "impeccable": {
+    "source": "impeccable",
+    "entry": ".agents/skills/impeccable/SKILL.md",
+    "docs": {
+      ".agents/skills/impeccable/SKILL.md": "13a9adb502237d409e1341df034d020df6206bd44f6879d80b4ded48d751d20b",
+      ".agents/skills/impeccable/reference/adapt.md": "fa68e46b9d163923717da6b3826782ded4a4d32434553994b5dd10bdf08d7399",
+      ".agents/skills/impeccable/reference/adapt.native.md": "2455a2613e1fa29b986521c73cbad9424ccda70ef6cbe505779dbca5e16272a2",
+      ".agents/skills/impeccable/reference/android.md": "43780abcf10ac12a569d98001ae38af2b337727a0f7ce66268246ac1d54b5d34",
+      ".agents/skills/impeccable/reference/animate.md": "737325d1985d876ecd366ae7d25120c434711a7e9288dc24a6baa84d8b58e94c",
+      ".agents/skills/impeccable/reference/audit.md": "1e62235cf69a81b2e759b0e9c225d593045b49d43a08d1c20e0099a47f0ddaf9",
+      ".agents/skills/impeccable/reference/audit.native.md": "f2d78b4d43fe377e391472cb9444cd2386f745b761efabda081d34ff26f16bfb",
+      ".agents/skills/impeccable/reference/bolder.md": "e8b19038cf77f744939b7052aa861f703e55207f507e9f180f0a6e5bc31e28f7",
+      ".agents/skills/impeccable/reference/clarify.md": "173dd66abe65633910dcb04a51f40d6ff2a793f87088f022a02fc4cad24dd133",
+      ".agents/skills/impeccable/reference/colorize.md": "bc5f71f1129d0f2c310d913d07c8dc609a1d25644121bd78c308f42d52a0b9e9",
+      ".agents/skills/impeccable/reference/component-review.md": "10489e5265e49a4ef2737cd0e674c149ed41e1f703efe922e53ea3c91e833427",
+      ".agents/skills/impeccable/reference/craft-floor.md": "af89bf8e7209a4b35dec426ccab416cab543bd84740b729c42c10e309a6999bc",
+      ".agents/skills/impeccable/reference/craft.md": "9205e222bc6565b37fb504ceec93233c2d2a456802b69d16e6b1c44723907c4c",
+      ".agents/skills/impeccable/reference/critique-rubric.md": "ba070404e3f61c62b40c25a5d096b803825408de12a0fbb559b1587c89692866",
+      ".agents/skills/impeccable/reference/critique.md": "c2701c41d54fe44de34d0abf083a34695e587a14ac74111f4bd3ef48ab883aa1",
+      ".agents/skills/impeccable/reference/degraded/asset-producer.md": "cf726ce0c7dd1005078fbf560745d4114afe363319648cc9de42d1536370d117",
+      ".agents/skills/impeccable/reference/degraded/documenter.md": "5a175082e1357b20cbf25c965e18b520700aa441d9fdb76757cc43fc590b9305",
+      ".agents/skills/impeccable/reference/degraded/finish-reviewer.md": "905e318d3664baae7ac01afa8d52446e8e9aff92ed549a582cd71f6569411ae9",
+      ".agents/skills/impeccable/reference/degraded/manual-edit-applier.md": "4e377450509b555420c94d7c63e4273c4cf304c8aa8825766d1c945e24f09a3a",
+      ".agents/skills/impeccable/reference/degraded/motion-reviewer.md": "363003cd992724abdec08c30d54e79e33829d1938b5f875a7770be98d15e043f",
+      ".agents/skills/impeccable/reference/delight.md": "098a891028ce59c212b747d3c70468dd750aff7053a703d1336045ed31e0da7c",
+      ".agents/skills/impeccable/reference/distill.md": "dcf3b5ccf15d5d048114291129685faf9639d15f4def15ab0a68e4acdc1ef94a",
+      ".agents/skills/impeccable/reference/doctor.md": "2d9d59bddb5cc675339f7558232414d2dcb89770c046b2e1f2a24c90d2e1204a",
+      ".agents/skills/impeccable/reference/document.md": "b702eab1469db230242c0dba3a59c60e8784283f2596e8e591aca60ab329f223",
+      ".agents/skills/impeccable/reference/extract.md": "5477ae97189e5c1236cee71a25a5ae50014429a5a2e6da28355c8021a6cdeddd",
+      ".agents/skills/impeccable/reference/generate.md": "846a959a1fa43c2f458c1206bf970ea54a1325dd1452399d045f089cfa8b856f",
+      ".agents/skills/impeccable/reference/harden.md": "4167eb7fc456cdfe09ff0ac2dbcb5e59cee57e590137aab6cc8ec08aafb6d775",
+      ".agents/skills/impeccable/reference/hooks.md": "c719a5782f228d2f3f600d1058efbeaff664e899bdc2e7bc361ca497143cf8d5",
+      ".agents/skills/impeccable/reference/init.md": "e4cd83bbd95fe3326e2796e5a1ed69ef5ded138647af0b053e6b0b8141b23b0f",
+      ".agents/skills/impeccable/reference/ios.md": "40c87038b5f75147a5952a96237acf312a327bf70c1bcd8e0a5f064625ae9668",
+      ".agents/skills/impeccable/reference/layout.md": "9d5546711d51122cb47ec855a7e7f223bfb9ceed22f04fbd7add431c7dd26b02",
+      ".agents/skills/impeccable/reference/live-setup.md": "13096bc58e6ed3e074ffd55cb6113f4eb7c0c12c50903aa4e71a7b5e225a354d",
+      ".agents/skills/impeccable/reference/live.md": "6809976fec758736fa66dbed6b09894ecfe1771ee1926c27c027e61afdea23be",
+      ".agents/skills/impeccable/reference/mode-operate.md": "7a52dd7a94ee75f6ae89542c86a1b6e1d306812b16e0d9dbf12d4acad44d148b",
+      ".agents/skills/impeccable/reference/mode-persuade.md": "21e78c8a77badb3f83290cd4577ed3b24bd4dd3b57136d7da75733d4f3ee9ac0",
+      ".agents/skills/impeccable/reference/mode-read.md": "a569989e6a3d6453b4c45e9474e162a15cc54e11732ac6baa7990a6e7cccc0b5",
+      ".agents/skills/impeccable/reference/new-work-comp.md": "af8b2b5776a5f673f6fb3ce8a7a2fe790b8df12a5723cb65f02fffbed8c38c5d",
+      ".agents/skills/impeccable/reference/new-work-world.md": "6a8d359469e548fa2678dfe5998513279333f165f427756682106b147fc76fdb",
+      ".agents/skills/impeccable/reference/new-work.md": "85686ca416f24746ebbed160813575f2d9fadc95d7276668b9cae535ab2992b1",
+      ".agents/skills/impeccable/reference/onboard.md": "fde093391d5b8ce6a68c99c60be993f14486ec6be0bc12415fdc93b39c56c192",
+      ".agents/skills/impeccable/reference/operate.md": "66db3c97508195074f8dbaee1bf964dc69424c99d3d0ac2b65bc8ceac966e37f",
+      ".agents/skills/impeccable/reference/optimize.md": "092c85e5a644e6e528aaff0f341ee1ed57e012c195162fef0a5fc97605f9bb73",
+      ".agents/skills/impeccable/reference/overdrive.md": "ad0465df104431974d2cca39a910c84c72afad3addb1ddd4c8bf418dffdb653c",
+      ".agents/skills/impeccable/reference/polish.md": "e5f14064b59379f7c1fe1939485806342108b055f79c1fd1eda49516f8f4389c",
+      ".agents/skills/impeccable/reference/quieter.md": "e3bfcb08302cf14347f2a09de6460b1ec8df12dbf2c7d8474bede9a159298c3a",
+      ".agents/skills/impeccable/reference/region-map.md": "778cedc9199b407d3e23fa1041e38d548b00b1101a33517aa2a2eb299f9d0edc",
+      ".agents/skills/impeccable/reference/routing.md": "8c9aac06b4e6f61a7d9765fe2209791982400c8276dd3ae256c2381b5277a536",
+      ".agents/skills/impeccable/reference/shape.md": "e037e5165c316255fde107dadfbdd34aaf9064941c751a066bf57014d48e2317",
+      ".agents/skills/impeccable/reference/typeset.md": "e92e6b687dea48ee4b9e7456cd96d10828a79bae98ed0c31a2483cb3b7ce5ae1",
+      ".agents/skills/impeccable/reference/visualize.md": "953a7c69e893d161b88789480bd21d33b583a3adfd71c7f6bdc387e78baad3ff"
+    }
+  },
+  "influencer-discovery": {
+    "source": "marketing",
+    "entry": "skills/research/influencer-discovery/SKILL.md",
+    "docs": {
+      "skills/research/influencer-discovery/SKILL.md": "87d3fe780bfa8a86013cc587366d265e55a9cbadbd9c06cf00f26a689f5c4548"
+    }
+  },
+  "infostyle": {
+    "source": "infostyle",
+    "entry": "skills/infostyle/SKILL.md",
+    "docs": {
+      "skills/infostyle/SKILL.md": "42930e4b32a13b67b60b17d90d91d731acaa06175173cc77a3dc93d0b3d68306",
+      "skills/infostyle/references/examples.md": "3346e080e76923f4e2686d9c147486203774878f39b3950f6613964d14dda701",
+      "skills/infostyle/references/manipulation-patterns.md": "27c90c02746c72c53f103bfa2a05ec815892021aafeae56a36176518ee2ec072",
+      "skills/infostyle/references/scoring.md": "bb35e3051787e1e8305eca6072a9d0a2f43cf62cbd7dbae8dac7f38a4d1d7043",
+      "skills/infostyle/references/stop-words.md": "1b95c41ad0dd0148d23ff78b24776ef254bc76884118ffa6752aa877f0931d11",
+      "skills/infostyle/references/text-types.md": "77b79bfb01a85b37a20a0b6cec85b3650a26245ba94ab2fde8862dd10e7d4627"
+    }
+  },
+  "keyword-research": {
+    "source": "marketing",
+    "entry": "skills/research/keyword-research/SKILL.md",
+    "docs": {
+      "skills/research/keyword-research/SKILL.md": "23dfc377fd326474a93688d2ba0af6a27402046ea0e86ac6a6e32574754ead68"
+    }
+  },
+  "nlm-skill": {
+    "source": "notebooklm",
+    "entry": "src/notebooklm_tools/data/SKILL.md",
+    "docs": {
+      "src/notebooklm_tools/data/SKILL.md": "65add4cc6c0814195d05faf95c7e6ba4cadf5000d73a986af557b9014aada52e",
+      "src/notebooklm_tools/data/references/command_reference.md": "d35833c00d0817a81df03a5dd91b4fdd9a699fa94ff714a1d6762aec14896bcf",
+      "src/notebooklm_tools/data/references/immersive-audio-guide.md": "d6ee8160dd99e755e14b5059faaf3c126ced78a3fcc2c6f6013d1e49199d83d9",
+      "src/notebooklm_tools/data/references/interactive-sites-guide.md": "8ba47a953abf548f584d7bd3727b73537629f10a0664989f58f2835cc5ffa95a",
+      "src/notebooklm_tools/data/references/remote-mcp.md": "9d109d5e9c0698aaaf0b0194f72df84531de719cd46763e52195931c54f272c4",
+      "src/notebooklm_tools/data/references/studio-prompt-examples.md": "68402428e776e8c2de90a57766e903429b8b68f981f1d0b8a5f9555c6380de13",
+      "src/notebooklm_tools/data/references/studio-prompting-guide.md": "2e71f48a2122ebe54742d7bf17e24aee34c0c4906875d9577a6695a0bc58f7fd",
+      "src/notebooklm_tools/data/references/troubleshooting.md": "8d49ff6f1680451a09c145825411c1d6835af9f1c880c82164545c0ea9ad999a",
+      "src/notebooklm_tools/data/references/workflows.md": "d3fa1381c4c72f1d1a834dc1aaaf2c26a244b6e312f5b3ced1186fdb3bb33a20"
+    }
+  },
+  "obsidian-cli-bases-and-bookmarks": {
+    "source": "obsidian",
+    "entry": "skills/obsidian-cli-bases-and-bookmarks/SKILL.md",
+    "docs": {
+      "skills/obsidian-cli-bases-and-bookmarks/SKILL.md": "ee033b44880af43fa57341c6caae8a73527c19b1e169fd415caa4b5310a637df",
+      "skills/obsidian-cli-bases-and-bookmarks/references/limitations-and-boundaries.md": "4e727dae2a5b85688334841e0c2f53623c0e4c6c672b2a39ab4ea6d7e79bcad2",
+      "skills/obsidian-cli-bases-and-bookmarks/references/obsidian-cli-bases-bookmarks-playbook.md": "192b19b815f5bf6e876474aa5066985ee075b2a1093b16a00404187f7e8c8346",
+      "skills/obsidian-cli-bases-and-bookmarks/references/source-links.md": "4915bb2665c7a025e6bffda3f459654595caebda332c1142c09083dd65c2a0fd",
+      "skills/obsidian-cli-bases-and-bookmarks/references/validation.md": "984516847f09c114c648203b6aee2462ca3f551e09dabd83e53ceb88b411716d"
+    }
+  },
+  "obsidian-cli-devtools": {
+    "source": "obsidian",
+    "entry": "skills/obsidian-cli-devtools/SKILL.md",
+    "docs": {
+      "skills/obsidian-cli-devtools/SKILL.md": "13a4f0d4a8edab529b784181c6be0ff01cc51376aa9c82f354b2dc871c792b8c",
+      "skills/obsidian-cli-devtools/references/limitations-and-boundaries.md": "cedf2947df93912fb963602d3999b4f14486ac4a7201c67f90757fe20165fa3d",
+      "skills/obsidian-cli-devtools/references/obsidian-cli-devtools-playbook.md": "d9284f9802f0000b613da2218c07b7dc111ba2a32e4ab3f311f29d131c9d1888",
+      "skills/obsidian-cli-devtools/references/source-links.md": "9ef7d823719cfe2a549173cb590c7f72c4a4ef5a7a945b3ba1949be12ffb11ff",
+      "skills/obsidian-cli-devtools/references/validation.md": "aee6e7201ee516e1161d8df01db68a5dda7fea7758dc2ed55cf2c4a8930c211b"
+    }
+  },
+  "obsidian-cli-runtime-admin": {
+    "source": "obsidian",
+    "entry": "skills/obsidian-cli-runtime-admin/SKILL.md",
+    "docs": {
+      "skills/obsidian-cli-runtime-admin/SKILL.md": "239ae2015d7a2dd2c850263bb4977506df2a5a35756312cc6a9c8e3ca7ac3bf2",
+      "skills/obsidian-cli-runtime-admin/references/limitations-and-boundaries.md": "f151c90d2c7128a81944663318f07d5860c2bb69da12c89fd776ef21babfb2b3",
+      "skills/obsidian-cli-runtime-admin/references/obsidian-cli-runtime-admin-playbook.md": "16be253452a7906b0000129e9f6daef850c90383ea23fd835da42be9e87b8ed3",
+      "skills/obsidian-cli-runtime-admin/references/source-links.md": "4915bb2665c7a025e6bffda3f459654595caebda332c1142c09083dd65c2a0fd",
+      "skills/obsidian-cli-runtime-admin/references/validation.md": "9c91c2c63b5d0d65d627f82101f6233f47fc35546faecb5e41fc053ffc9330ed"
+    }
+  },
+  "obsidian-cli-sync-and-publish": {
+    "source": "obsidian",
+    "entry": "skills/obsidian-cli-sync-and-publish/SKILL.md",
+    "docs": {
+      "skills/obsidian-cli-sync-and-publish/SKILL.md": "658df61629a086eb0065316a2a28227ee60cc16dbcf6c9b17fa808383296fd86",
+      "skills/obsidian-cli-sync-and-publish/references/limitations-and-boundaries.md": "b985d5809487a9f911b6250c592a937b8f29a300f1d93498f42c45c4871ac652",
+      "skills/obsidian-cli-sync-and-publish/references/obsidian-cli-sync-publish-playbook.md": "c07d3a9b5c2aa00e79f249f2619978993cff7982782062b5444947f29c8224e6",
+      "skills/obsidian-cli-sync-and-publish/references/source-links.md": "c27af35842c953c2514a36046b69c49a334db7325587534634e202d0ba0128f4",
+      "skills/obsidian-cli-sync-and-publish/references/validation.md": "f3a884d75f2b354d2815ae20886808b7b75a89fb68c9891465740ea49e9c8c5f"
+    }
+  },
+  "obsidian-cli-workflows": {
+    "source": "obsidian",
+    "entry": "skills/obsidian-cli-workflows/SKILL.md",
+    "docs": {
+      "skills/obsidian-cli-workflows/SKILL.md": "0cbbe1015568aeb5df75732b5fae93594381bf21eff2b8c4242769b7f863b6b0",
+      "skills/obsidian-cli-workflows/references/capture-recipes.md": "0d71e4a03c66e4352b8ac8598d97e45ba3af866741b20887be9f30553661e2cd",
+      "skills/obsidian-cli-workflows/references/cited-retrieval.md": "55369e330012ee7502b421d3769b77e43c960657fb9cec067ae97a2da775dc9d",
+      "skills/obsidian-cli-workflows/references/decision-capture.md": "682cd4c4dd7d6b880fcb2c8387024c0cdfffd47ba090aa12c979cbb44cd15834",
+      "skills/obsidian-cli-workflows/references/limitations-and-boundaries.md": "f6e88b9b159d67de340762b57bbe500ffc99f336cf1856cf650d6fbedd1412ac",
+      "skills/obsidian-cli-workflows/references/playbook.md": "02821709e38acc8e2ebe5eeaee44dbd4af0073e678bf06867412f7d0e15e4094",
+      "skills/obsidian-cli-workflows/references/source-links.md": "2569ced5734bac8571414cbb1383f52374e920806b343523a1a77bcf0e8fc499",
+      "skills/obsidian-cli-workflows/references/validation.md": "5cc6a8c74277c47e55b541b521bfac00b95645bd7607a784fa094370f0459a4f",
+      "skills/obsidian-cli-workflows/references/vault-audit.md": "0bf4bb29c0c09e4c0f5656084d0388ecd928ab4cc3746ab7654def2d7902f8b3",
+      "skills/obsidian-cli-workflows/references/workflow-registry.md": "6da19762801f1a5243969b555d9f355a71c7eb7f6b09fc314ae706dbabb159ff"
+    }
+  },
+  "obsidian-cli-workspace-and-navigation": {
+    "source": "obsidian",
+    "entry": "skills/obsidian-cli-workspace-and-navigation/SKILL.md",
+    "docs": {
+      "skills/obsidian-cli-workspace-and-navigation/SKILL.md": "f42a80fd62952b19a0a4a0246b5e350f6d0455ae754ac5d74f6484199abadd2c",
+      "skills/obsidian-cli-workspace-and-navigation/references/limitations-and-boundaries.md": "ede6b10e9e9eeb4bb52bbe38066119d527c9a63452c7265bcee82b6cacf00cc5",
+      "skills/obsidian-cli-workspace-and-navigation/references/obsidian-cli-workspace-navigation-playbook.md": "f6ca2a0ea1709d8d09e838e1e5297ef085f231afdf9c11f943b1a5e00d5d059c",
+      "skills/obsidian-cli-workspace-and-navigation/references/source-links.md": "4915bb2665c7a025e6bffda3f459654595caebda332c1142c09083dd65c2a0fd",
+      "skills/obsidian-cli-workspace-and-navigation/references/validation.md": "90100e484fbe6a86d02f31936e799ab7ea41930102ce207328e5979d3068e911"
+    }
+  },
+  "obsidian-official-cli": {
+    "source": "obsidian",
+    "entry": "skills/obsidian-official-cli/SKILL.md",
+    "docs": {
+      "skills/obsidian-official-cli/SKILL.md": "e5fde590b349d7bfb2b94461fef7b0412280fef4170ddd8f7b1018a106a845ee",
+      "skills/obsidian-official-cli/references/authoring-and-revision.md": "70e25b2886634dda4641ea39aafb3b9723ba20316552f7d8fc07bbfcc5152258",
+      "skills/obsidian-official-cli/references/capability-cookbook.md": "7a6632be8b8ffdaa9f96c16c8b45551a448aabd1f9615d92ee8074c39387fcc6",
+      "skills/obsidian-official-cli/references/limitations-and-boundaries.md": "24ae27c3fa1beb88186ae9d0f698d3338492bea08962a9b71b56bcb67135be4f",
+      "skills/obsidian-official-cli/references/maintenance-notes.md": "9749e2efa13207e18d09a0eeb074272db8aed444bacbbca9ec8a2cb1b92202f9",
+      "skills/obsidian-official-cli/references/obsidian-cli-capability-inventory-2026-04-21.md": "9e6e0a3758960dd2e2270fbb8282dc06042750d8f9ea71542fde79120b812334",
+      "skills/obsidian-official-cli/references/obsidian-cli-command-playbook.md": "77e394aeb4d99a5cac20d4316821dd05acb33a67adb50a6b5ca70f00eacb0e2b",
+      "skills/obsidian-official-cli/references/obsidian-cli-skill-catalog-brainstorm-2026-04-21.md": "89af19d433c5975a6816b9b2a97c8f9a8c1a38ceb0842e4c41e82bcff3908cd4",
+      "skills/obsidian-official-cli/references/obsidian-cli-skill-routing-matrix-2026-04-21.md": "b019e956ca0334734b5dca6a7ef143f01c1a0321c1d0e44213fddfb59e6e6adf",
+      "skills/obsidian-official-cli/references/obsidian-markdown.md": "6e51a4af1b9650e294a909340f482a9ada187b4802a8d7b416092b2a8308be1b",
+      "skills/obsidian-official-cli/references/one-command-workflow-candidates-2026-04-21.md": "ca1fb7707b4612d9ae8d2aae14565da496f7723b032e1d5775cd1434a97dc376",
+      "skills/obsidian-official-cli/references/source-links.md": "77e983e0f8fd24592704bb63834bfcea5621bc86d19995912f61877a3ce972bf",
+      "skills/obsidian-official-cli/references/validation.md": "ec8a55412ce0c54d959b7865144aeafea97241787ba15d8a3ea5768914ea4af6"
+    }
+  },
+  "reply-writer": {
+    "source": "marketing",
+    "entry": "skills/reddit/reply-writer/SKILL.md",
+    "docs": {
+      "skills/reddit/reply-writer/SKILL.md": "b875cc1d8cc757b090cbc0c2fada930088b3a907595bd6a04b420a9e93c05f22"
+    }
+  },
+  "ru-text": {
+    "source": "ru-text",
+    "entry": "skills/ru-text/SKILL.md",
+    "docs": {
+      "skills/ru-text/SKILL.md": "aa9d5764536ac353522446f2e4cc424b5bc78c5558b61195fbf2efc4801ab7d2",
+      "skills/ru-text/references/addenda.md": "108c8935c3e7dcde834ec5293c7beee75f6b3bf508360d1b39ea403b4cebc950",
+      "skills/ru-text/references/anti-patterns.md": "5c31b4671ccbe7a4c9c0733e969c915f37e56e9a84a7d0442547cf43db5a9ac7",
+      "skills/ru-text/references/business-writing.md": "689895e01768e129b38ffebf0dff14f577c32b677040d361d301a561fc97b2ae",
+      "skills/ru-text/references/editorial-grammar.md": "9f4788d2cb28928b25646a66139c0169e1c7f9de5a6711dff4a98902a7673cca",
+      "skills/ru-text/references/editorial-punctuation.md": "ce00bb46fb1c7d9718742abdf3602dc91600ad953b680aa8db602ed15a3ff4ba",
+      "skills/ru-text/references/info-style.md": "fe31d5bb9bf13aee7742bdca830889ed3f716d581651c9e2c5ed29b602d394ce",
+      "skills/ru-text/references/scoring.md": "2556092becd94f05a5795631f06d506810eb061a85dda0594b8033580fc94bf2",
+      "skills/ru-text/references/sources.md": "008e6bb32e64877b91d06eeb81e3e369004a29d03627550439215165d795045b",
+      "skills/ru-text/references/typography.md": "72c7074daf593123a255b443effe514a2e844d9175791ccfe85ccf9518ee5d98",
+      "skills/ru-text/references/ux-writing.md": "7802bc126bff4f754e4eeb0f8b986dd967ac876c038d23a0a63b5846248b4cee"
+    }
+  },
+  "search-page-audit": {
+    "source": "marketing",
+    "entry": "skills/search/search-page-audit/SKILL.md",
+    "docs": {
+      "skills/search/search-page-audit/SKILL.md": "3e24723d6d09e80655402ed1a71f160734ac7d3714ba9bd097d81043c1502deb"
+    }
+  },
+  "social-post-writer": {
+    "source": "marketing",
+    "entry": "skills/content/social-post-writer/SKILL.md",
+    "docs": {
+      "skills/content/social-post-writer/SKILL.md": "2cc7963f627d53f238c385e6b922d5735296eedf407f753cd8a261292ff35d12"
+    }
+  },
+  "team-mode": {
+    "source": "team-mode",
+    "entry": "skills/team-mode/SKILL.md",
+    "docs": {
+      "skills/team-mode/SKILL.md": "b7298622cefb4649146760a7b291ba7fd630594652ef990207e58ae11e3dd486"
+    }
+  },
+  "theme-factory": {
+    "source": "anthropic-skills",
+    "entry": "skills/theme-factory/SKILL.md",
+    "docs": {
+      "skills/theme-factory/SKILL.md": "c35893e221e28895c52143cc11bf30e41a44817796b39d4b15727dadc9796552"
+    }
+  },
+  "tilda-sites": {
+    "source": "tilda",
+    "entry": "SKILL.md",
+    "docs": {
+      "SKILL.md": "537c506e7d51a4af2ba7328d1e7cb5e1c37c9029ea03e8b1099328476cce7fe6"
+    }
+  },
+  "typesafe-ai": {
+    "source": "typesafe",
+    "entry": "skills/typesafe-ai/SKILL.md",
+    "docs": {
+      "skills/typesafe-ai/SKILL.md": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724"
+    }
+  }
+}

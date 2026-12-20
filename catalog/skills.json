@@ -1,0 +1,195 @@
+{
+  "accessibility-audit": {
+    "mode": "disabled",
+    "sourceStatus": "local-only"
+  },
+  "amo-crm-api": {
+    "mode": "explicit",
+    "reference": "amo-crm-api"
+  },
+  "anti-ai-rhetoric": {
+    "mode": "disabled",
+    "reference": "anti-ai-rhetoric"
+  },
+  "avoid-ai-writing": {
+    "mode": "disabled",
+    "reference": "avoid-ai-writing"
+  },
+  "babysit": {
+    "mode": "explicit",
+    "host": "Cursor"
+  },
+  "canonical-state": {
+    "mode": "auto"
+  },
+  "canvas": {
+    "mode": "explicit",
+    "host": "Cursor"
+  },
+  "chip-handoff": {
+    "mode": "explicit"
+  },
+  "codex-imagegen": {
+    "mode": "disabled",
+    "sourceStatus": "local-only"
+  },
+  "compact-instructions": {
+    "mode": "explicit"
+  },
+  "create-hook": {
+    "mode": "explicit",
+    "host": "Cursor"
+  },
+  "create-rule": {
+    "mode": "explicit",
+    "host": "Cursor"
+  },
+  "create-skill": {
+    "mode": "explicit",
+    "host": "Cursor"
+  },
+  "create-subagent": {
+    "mode": "explicit",
+    "host": "Cursor"
+  },
+  "current-docs": {
+    "mode": "auto"
+  },
+  "development-verification": {
+    "mode": "auto"
+  },
+  "drawio-skill": {
+    "mode": "disabled",
+    "reference": "drawio-skill"
+  },
+  "engineering-workflow": {
+    "mode": "auto"
+  },
+  "hatch-pet": {
+    "mode": "disabled",
+    "reference": "hatch-pet"
+  },
+  "human-writing": {
+    "mode": "disabled",
+    "sourceStatus": "local-only"
+  },
+  "idiomatic-stack-builder": {
+    "mode": "auto"
+  },
+  "impeccable": {
+    "mode": "disabled",
+    "reference": "impeccable"
+  },
+  "infostyle": {
+    "mode": "disabled",
+    "reference": "infostyle"
+  },
+  "jev-workflow": {
+    "mode": "auto",
+    "workflow": "jev"
+  },
+  "local-windows-tooling": {
+    "mode": "auto",
+    "workflow": "powershell"
+  },
+  "marketing-research": {
+    "mode": "auto",
+    "workflow": "marketing"
+  },
+  "migrate-to-skills": {
+    "mode": "explicit",
+    "host": "Cursor"
+  },
+  "nlm-skill": {
+    "mode": "explicit",
+    "reference": "nlm-skill"
+  },
+  "obsidian-cli-bases-and-bookmarks": {
+    "mode": "explicit",
+    "reference": "obsidian-cli-bases-and-bookmarks"
+  },
+  "obsidian-cli-devtools": {
+    "mode": "explicit",
+    "reference": "obsidian-cli-devtools"
+  },
+  "obsidian-cli-runtime-admin": {
+    "mode": "explicit",
+    "reference": "obsidian-cli-runtime-admin"
+  },
+  "obsidian-cli-sync-and-publish": {
+    "mode": "explicit",
+    "reference": "obsidian-cli-sync-and-publish"
+  },
+  "obsidian-cli-workflows": {
+    "mode": "explicit",
+    "reference": "obsidian-cli-workflows"
+  },
+  "obsidian-cli-workspace-and-navigation": {
+    "mode": "explicit",
+    "reference": "obsidian-cli-workspace-and-navigation"
+  },
+  "obsidian-official-cli": {
+    "mode": "explicit",
+    "reference": "obsidian-official-cli"
+  },
+  "product-architect-gate": {
+    "mode": "auto"
+  },
+  "production-quality-guard": {
+    "mode": "auto"
+  },
+  "root-cause-engineering": {
+    "mode": "auto"
+  },
+  "ru-text": {
+    "mode": "disabled",
+    "reference": "ru-text"
+  },
+  "ryzen-codex-accelerator": {
+    "mode": "explicit",
+    "sourceStatus": "local-only"
+  },
+  "shell": {
+    "mode": "explicit",
+    "host": "Cursor"
+  },
+  "statusline": {
+    "mode": "explicit",
+    "host": "Cursor"
+  },
+  "structural-code-tools": {
+    "mode": "auto",
+    "workflow": "lazycodex"
+  },
+  "task-start": {
+    "mode": "explicit"
+  },
+  "team-mode": {
+    "mode": "auto",
+    "reference": "team-mode"
+  },
+  "text-quality": {
+    "mode": "explicit",
+    "workflow": "ru-text"
+  },
+  "theme-factory": {
+    "mode": "disabled",
+    "reference": "theme-factory"
+  },
+  "tilda-sites": {
+    "mode": "explicit",
+    "reference": "tilda-sites"
+  },
+  "typesafe-ai": {
+    "mode": "auto",
+    "reference": "typesafe-ai"
+  },
+  "update-cli-config": {
+    "mode": "explicit",
+    "host": "Cursor"
+  },
+  "update-cursor-settings": {
+    "mode": "explicit",
+    "host": "Cursor"
+  }
+}

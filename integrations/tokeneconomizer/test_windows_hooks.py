@@ -1,0 +1,113 @@
+#!/usr/bin/env python3
+"""Check a newly built TokenEconomizer marketplace in an isolated PowerShell process."""
+
+import argparse
+import json
+import os
+from pathlib import Path
+import runpy
+import subprocess
+import tempfile
+
+
+EVENTS = ("SessionStart", "UserPromptSubmit", "Stop", "SessionEnd")
+SESSION = "00000000-0000-4000-8000-000000000001"
+
+
+def invoke(shell: str, command: str, payload: bytes, root: Path,
+           env: dict[str, str], pipeline: bool) -> subprocess.CompletedProcess:
+    if pipeline:
+        # Codex 0.179.0 EnvironmentCommandExecutor, with stdin left open.
+        command = (
+            "$global:LASTEXITCODE = 0\n"
+            f"[Console]::In.ReadLine() | {command}\n"
+            "if ($?) { exit 0 }\n"
+            "if ($LASTEXITCODE) { exit $LASTEXITCODE }\n"
+            "exit 1"
+        )
+    args = [shell, "-NoProfile", "-NonInteractive", "-Command", command]
+    if not pipeline:
+        return subprocess.run(args, cwd=root, env=env, input=payload, capture_output=True,
+                              timeout=20)
+    with subprocess.Popen(args, cwd=root, env=env, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
+                          stderr=subprocess.PIPE) as process:
+        try:
+            process.stdin.write(payload)
+            process.stdin.flush()
+            status = process.wait(timeout=20)
+            return subprocess.CompletedProcess(args, status, process.stdout.read(), process.stderr.read())
+        finally:
+            if process.poll() is None:
+                process.kill()
+                process.wait(timeout=5)
+
+
+def message(event: str, root: Path, transcript: Path) -> bytes:
+    payload = {"hook_event_name": event, "cwd": str(root), "transcript_path": str(transcript),
+               "session_id": SESSION, "source": "startup", "prompt": "Пример é 日本語 😀"}
+    return (json.dumps(payload, ensure_ascii=False) + "\n").encode("utf-8")
+
+
+def exercise(shell: str, commands: dict[str, str], sandbox: Path, plugin: Path,
+             pipeline: bool) -> None:
+    keys = {"SYSTEMROOT", "WINDIR", "COMSPEC", "PATH", "PATHEXT"}
+    env = {key: value for key, value in os.environ.items() if key.upper() in keys}
+    for key in ("HOME", "USERPROFILE", "APPDATA", "LOCALAPPDATA", "TEMP", "TMP"):
+        env[key] = str(sandbox)
+    root = sandbox / "Рабочий каталог"
+    root.mkdir()
+    state = sandbox / "state"
+    transcript = root / "Русский é 日本語 😀.jsonl"
+    transcript.write_text(json.dumps({"type": "session_meta", "payload": {"id": SESSION}}) + "\n",
+                          encoding="utf-8")
+    env.update(CODEX_HOME=str(sandbox), TOKENECONOMIZER_HOME=str(state),
+               TE_FOLD_SYNC="1", TE_REPOMAP="off", TE_HISTORY_IMPORT="off")
+    # Check the preferred root and compatibility fallback in separate shell runs.
+    root_key = "CLAUDE_PLUGIN_ROOT" if pipeline else "PLUGIN_ROOT"
+    env[root_key] = str(plugin)
+    for event in EVENTS:
+        result = invoke(shell, commands[event], message(event, root, transcript), root, env, pipeline)
+        assert result.returncode == 0, (event, pipeline, result.stderr)
+        assert isinstance(json.loads(result.stdout), dict), (event, pipeline)
+        if event == "SessionStart":
+            records = list(state.rglob(f"sessions/{SESSION}.json"))
+            assert len(records) == 1, (event, pipeline, records)
+            assert json.loads(records[0].read_bytes())["transcript"] == str(transcript)
+
+    start = commands["SessionStart"]
+    payload = message("SessionStart", root, transcript)
+    del env[root_key]
+    missing = invoke(shell, start, payload, root, env, pipeline)
+    assert missing.returncode != 0 and b"plugin root is missing" in missing.stderr
+    failing = sandbox / "failing plugin"
+    (failing / "scripts").mkdir(parents=True)
+    (failing / "scripts" / "te_bootstrap.py").write_text("raise SystemExit(2)\n", encoding="utf-8")
+    env[root_key] = str(failing)
+    assert invoke(shell, start, payload, root, env, pipeline).returncode == 2
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("marketplace", type=Path)
+    parser.add_argument("--shell", default="pwsh.exe")
+    parser.add_argument("--scratch", type=Path, help="directory for isolated temporary state")
+    args = parser.parse_args()
+    if os.name != "nt":
+        parser.error("The Windows PowerShell smoke check requires Windows")
+    marketplace = args.marketplace.resolve(strict=True)
+    materializer = runpy.run_path(str(Path(__file__).with_name("materialize.py")))
+    materializer["verify"](marketplace, materializer["python_binding"]())
+    plugin = marketplace / "tokeneconomizer"
+    hook_file = plugin / "hooks/codex-hooks.json"
+    hooks = json.loads(hook_file.read_bytes())["hooks"]
+    assert set(hooks) == set(EVENTS)
+    commands = {event: hooks[event][0]["hooks"][0]["commandWindows"] for event in EVENTS}
+    for pipeline in (False, True):
+        with tempfile.TemporaryDirectory(prefix="te-smoke-", dir=args.scratch) as temporary:
+            exercise(args.shell, commands, Path(temporary).resolve(), plugin, pipeline)
+        transport = "one-line pipeline" if pipeline else "direct stdin"
+        print(f"{transport}: four hooks, UTF-8 session path, missing root and exit status passed")
+
+
+if __name__ == "__main__":
+    main()

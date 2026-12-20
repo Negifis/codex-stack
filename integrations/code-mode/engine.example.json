@@ -1,0 +1,4 @@
+{
+  "command": "/absolute/path/to/engine-runtime",
+  "args": ["/absolute/path/to/engine-entrypoint"]
+}

@@ -1,0 +1,9 @@
+---
+name: root-cause-engineering
+description: "Diagnose a concrete failure, including a failing test, lint or type check, and verify its owning-layer repair."
+---
+
+Capture observed/expected behavior and reproduce, or establish sufficient causal evidence from code, logs and runtime. Find the source of truth and violated invariant before editing. Trace producer, storage/state and affected consumers when the symptom crosses layers. Inspect relevant tests and nearby patterns.
+State confirmed cause separately from assumptions. Fix the owner; preserve diagnostics and error semantics. Avoid broad fallback, arbitrary retries and symptom suppression. Validate the original failure and relevant edge states after the repair.
+For a failing test, lint or type check, decide which side is wrong, the code or the check, from the requirement, the contract, the history of both sides (git log, git blame, the change that turned it red) and observed behavior, never from which side is easier to change. Suspect the code first: a check that passed before and fails now has most likely caught a regression. Fix a regression in the code. Fix a lint or type error in the code too, unless the check's configuration is shown wrong (a wrong path, resolver, stub or version); then correct that configuration without disabling, excluding or suppressing anything. Change or remove a test only when the behavior it asserts is shown wrong, or was changed or removed on purpose, and say which in the change; never edit an assertion, expected value, snapshot, fixture or tolerance to match what the code now produces, and never skip or suppress the check. A regression test fails on the unfixed code and passes on the fix: run it both ways.
+If a hypothesis fails twice, stop local patching and reconsider evidence and ownership. The current lead agent owns diagnosis and integration. Preserve the user's chosen model and mode.

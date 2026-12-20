@@ -1,0 +1,77 @@
+{
+  "@ast-grep/cli": {
+    "url": "https://www.npmjs.com/package/@ast-grep/cli",
+    "observedVersion": "0.51.3",
+    "registryVersion": "0.51.4"
+  },
+  "@openai/codex": {
+    "url": "https://www.npmjs.com/package/@openai/codex",
+    "observedVersion": "0.179.0",
+    "registryVersion": "0.179.0"
+  },
+  "@piyapat/mssql-mcp-server": {
+    "url": "https://www.npmjs.com/package/@piyapat/mssql-mcp-server",
+    "observedVersion": "2.0.3",
+    "registryVersion": "2.1.1"
+  },
+  "@tokenade/cli": {
+    "url": "https://www.npmjs.com/package/@tokenade/cli",
+    "observedVersion": "2.0.15",
+    "registryVersion": "2.0.15"
+  },
+  "@zereight/mcp-gitlab": {
+    "url": "https://www.npmjs.com/package/@zereight/mcp-gitlab",
+    "observedVersion": "2.3.30",
+    "registryVersion": "3.4.1"
+  },
+  "chrome-devtools-mcp": {
+    "url": "https://www.npmjs.com/package/chrome-devtools-mcp",
+    "observedVersion": "1.17.0",
+    "registryVersion": "1.17.0"
+  },
+  "exa-mcp-server": {
+    "url": "https://www.npmjs.com/package/exa-mcp-server",
+    "observedVersion": "3.5.1",
+    "registryVersion": "3.7.0"
+  },
+  "mcp-atlassian": {
+    "url": "https://pypi.org/project/mcp-atlassian/",
+    "observedVersion": "0.24.7",
+    "registryVersion": "0.24.10"
+  },
+  "mcp-server-motherduck": {
+    "url": "https://pypi.org/project/mcp-server-motherduck/",
+    "observedVersion": "1.1.1",
+    "registryVersion": "1.1.1"
+  },
+  "notebooklm-mcp-cli": {
+    "url": "https://pypi.org/project/notebooklm-mcp-cli/",
+    "observedVersion": "0.11.4",
+    "registryVersion": "0.20.3"
+  },
+  "proxmox-mcp-server": {
+    "url": "https://pypi.org/project/proxmox-mcp-server/",
+    "observedVersion": "1.4.4",
+    "registryVersion": "1.4.4"
+  },
+  "shadcn": {
+    "url": "https://www.npmjs.com/package/shadcn",
+    "observedVersion": "4.24.1",
+    "registryVersion": "4.24.1"
+  },
+  "ssh-mcp": {
+    "url": "https://www.npmjs.com/package/ssh-mcp",
+    "observedVersion": "2.30.0",
+    "registryVersion": "2.34.0"
+  },
+  "typescript": {
+    "url": "https://www.npmjs.com/package/typescript",
+    "observedVersion": "5.9.3",
+    "registryVersion": "7.1.2"
+  },
+  "typescript-language-server": {
+    "url": "https://www.npmjs.com/package/typescript-language-server",
+    "observedVersion": "6.1.0",
+    "registryVersion": "6.1.0"
+  }
+}

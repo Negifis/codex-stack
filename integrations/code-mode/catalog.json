@@ -1,0 +1,463 @@
+{
+  "version": 1,
+  "engine": {
+    "label": "Compatible code-mode engine",
+    "sourceStatus": "user-provided",
+    "sources": []
+  },
+  "upstreams": {
+    "serena": {
+      "label": "Serena",
+      "transport": "stdio",
+      "adapterStatus": "public",
+      "sources": [
+        {
+          "kind": "adapter",
+          "url": "https://github.com/oraios/serena"
+        }
+      ],
+      "eager": false,
+      "enabledTools": [
+        "activate_project",
+        "get_symbols_overview",
+        "find_symbol",
+        "find_referencing_symbols",
+        "find_implementations",
+        "find_declaration",
+        "search_for_pattern",
+        "get_diagnostics_for_file"
+      ],
+      "observedVersion": "v2.1.0"
+    },
+    "codebase-memory": {
+      "label": "Codebase Memory MCP",
+      "transport": "stdio",
+      "adapterStatus": "public",
+      "sources": [
+        {
+          "kind": "adapter",
+          "url": "https://github.com/DeusData/codebase-memory-mcp"
+        }
+      ],
+      "eager": false,
+      "enabledTools": [
+        "index_repository",
+        "index_status",
+        "list_projects",
+        "check_index_coverage",
+        "get_graph_schema",
+        "get_architecture",
+        "search_graph",
+        "trace_path",
+        "detect_changes",
+        "query_graph",
+        "compare_graphs"
+      ],
+      "observedVersion": "0.12.1"
+    },
+    "gitlab": {
+      "label": "GitLab",
+      "transport": "stdio",
+      "adapterStatus": "public",
+      "sources": [
+        {
+          "kind": "adapter",
+          "url": "https://github.com/zereight/gitlab-mcp"
+        },
+        {
+          "kind": "service",
+          "url": "https://docs.gitlab.com/api/rest/"
+        }
+      ],
+      "eager": false,
+      "package": "@zereight/mcp-gitlab",
+      "observedVersion": "2.3.30"
+    },
+    "deepwiki": {
+      "label": "DeepWiki",
+      "transport": "streamable-http",
+      "adapterStatus": "public",
+      "sources": [
+        {
+          "kind": "adapter",
+          "url": "https://docs.devin.ai/work-with-devin/deepwiki-mcp"
+        }
+      ],
+      "eager": false,
+      "enabledTools": [
+        "read_wiki_structure",
+        "read_wiki_contents",
+        "ask_wiki_question"
+      ]
+    },
+    "notebooklm-mcp": {
+      "label": "NotebookLM MCP & CLI (Gemini Notebook)",
+      "transport": "stdio",
+      "adapterStatus": "public",
+      "sources": [
+        {
+          "kind": "adapter",
+          "url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli"
+        },
+        {
+          "kind": "service",
+          "url": "https://support.google.com/gemininotebook/"
+        }
+      ],
+      "eager": false,
+      "disabledTools": [
+        "save_auth_tokens",
+        "batch",
+        "chat_configure",
+        "chat_list",
+        "chat_get",
+        "chat_export",
+        "cross_notebook_query",
+        "download_artifact",
+        "download_all_artifacts",
+        "export_artifact",
+        "label",
+        "notebook_create",
+        "notebook_rename",
+        "notebook_delete",
+        "note",
+        "pipeline",
+        "research_start",
+        "research_status",
+        "research_import",
+        "notebook_share_status",
+        "notebook_share_public",
+        "notebook_share_invite",
+        "notebook_share_batch",
+        "tag",
+        "source_add",
+        "source_sync_drive",
+        "source_rename",
+        "source_delete",
+        "studio_create",
+        "studio_status",
+        "studio_delete",
+        "studio_revise"
+      ],
+      "package": "notebooklm-mcp-cli",
+      "observedVersion": "0.11.4"
+    },
+    "v8std": {
+      "label": "v8std",
+      "transport": "streamable-http",
+      "adapterStatus": "public",
+      "sources": [
+        {
+          "kind": "adapter",
+          "url": "https://github.com/zeegin/v8std"
+        },
+        {
+          "kind": "service",
+          "url": "https://v8std.ru/mcp/"
+        }
+      ],
+      "eager": false
+    },
+    "1c-syntax-helper": {
+      "label": "1C Syntax Helper",
+      "transport": "streamable-http",
+      "adapterStatus": "public",
+      "sources": [
+        {
+          "kind": "adapter",
+          "url": "https://github.com/Antonio1C/1c-syntax-helper-mcp"
+        },
+        {
+          "kind": "service",
+          "url": "https://1c-dn.com/1c_enterprise/1c_programming_language/"
+        }
+      ],
+      "eager": false,
+      "observedVersion": "39c9a81335bb",
+      "localVariation": true
+    },
+    "bsl-ls": {
+      "label": "BSL Language Server",
+      "transport": "stdio",
+      "adapterStatus": "public",
+      "sources": [
+        {
+          "kind": "adapter",
+          "url": "https://github.com/1c-syntax/bsl-language-server"
+        }
+      ],
+      "eager": false,
+      "observedVersion": "1.0.7"
+    },
+    "b24-dev-mcp": {
+      "label": "Bitrix24 Developer MCP",
+      "transport": "streamable-http",
+      "adapterStatus": "public",
+      "sources": [
+        {
+          "kind": "adapter",
+          "url": "https://github.com/bitrix24/mcp-rest-doc"
+        },
+        {
+          "kind": "service",
+          "url": "https://apidocs.bitrix24.com/ai-tools/mcp.html"
+        }
+      ],
+      "eager": false
+    },
+    "duckdb": {
+      "label": "DuckDB",
+      "transport": "stdio",
+      "adapterStatus": "user-provided",
+      "sources": [
+        {
+          "kind": "dependency",
+          "url": "https://github.com/motherduckdb/mcp-server-motherduck"
+        },
+        {
+          "kind": "service",
+          "url": "https://duckdb.org/docs/current/sql/introduction"
+        }
+      ],
+      "eager": false,
+      "enabledTools": [
+        "execute_query",
+        "list_tables",
+        "list_columns"
+      ],
+      "package": "mcp-server-motherduck",
+      "observedVersion": "1.1.1"
+    },
+    "exa": {
+      "label": "Exa",
+      "transport": "stdio",
+      "adapterStatus": "public",
+      "sources": [
+        {
+          "kind": "adapter",
+          "url": "https://github.com/exa-labs/exa-mcp-server"
+        },
+        {
+          "kind": "service",
+          "url": "https://exa.ai/docs/search/quickstart"
+        }
+      ],
+      "eager": false,
+      "package": "exa-mcp-server",
+      "observedVersion": "3.5.1"
+    },
+    "kubernetes": {
+      "label": "Kubernetes",
+      "transport": "stdio",
+      "adapterStatus": "public",
+      "sources": [
+        {
+          "kind": "adapter",
+          "url": "https://github.com/containers/kubernetes-mcp-server"
+        },
+        {
+          "kind": "service",
+          "url": "https://kubernetes.io/docs/reference/using-api/"
+        }
+      ],
+      "eager": false,
+      "observedVersion": "v0.1.3"
+    },
+    "grafana": {
+      "label": "Grafana",
+      "transport": "stdio",
+      "adapterStatus": "public",
+      "sources": [
+        {
+          "kind": "adapter",
+          "url": "https://github.com/grafana/mcp-grafana"
+        },
+        {
+          "kind": "service",
+          "url": "https://grafana.com/docs/grafana/latest/developer-resources/api-reference/http-api/"
+        }
+      ],
+      "eager": false,
+      "observedVersion": "v2.3.0+dirty",
+      "localVariation": true
+    },
+    "nomad": {
+      "label": "HashiCorp Nomad",
+      "transport": "stdio",
+      "adapterStatus": "public",
+      "sources": [
+        {
+          "kind": "adapter",
+          "url": "https://github.com/suyash1603/nomad-mcp-server"
+        },
+        {
+          "kind": "service",
+          "url": "https://developer.hashicorp.com/nomad/api-docs"
+        }
+      ],
+      "eager": false,
+      "observedVersion": "v1.4.0"
+    },
+    "proxmox": {
+      "label": "Proxmox VE",
+      "transport": "stdio",
+      "adapterStatus": "public",
+      "sources": [
+        {
+          "kind": "adapter",
+          "url": "https://github.com/GethosTheWalrus/proxmox-mcp"
+        },
+        {
+          "kind": "service",
+          "url": "https://www.proxmox.com/en/about/open-source/developers#proxmox-api"
+        }
+      ],
+      "eager": false,
+      "package": "proxmox-mcp-server",
+      "observedVersion": "1.4.4"
+    },
+    "zabbix": {
+      "label": "Zabbix",
+      "transport": "stdio",
+      "adapterStatus": "public",
+      "sources": [
+        {
+          "kind": "adapter",
+          "url": "https://github.com/mpeirone/zabbix-mcp-server"
+        },
+        {
+          "kind": "service",
+          "url": "https://www.zabbix.com/documentation/current/en/manual/api"
+        }
+      ],
+      "eager": false,
+      "observedVersion": "V2.0.0"
+    },
+    "mssql": {
+      "label": "Microsoft SQL Server",
+      "transport": "stdio",
+      "adapterStatus": "public",
+      "sources": [
+        {
+          "kind": "adapter",
+          "url": "https://github.com/PiyapatRag/mssql-mcp-server"
+        },
+        {
+          "kind": "service",
+          "url": "https://learn.microsoft.com/en-us/sql/sql-server/"
+        }
+      ],
+      "eager": false,
+      "package": "@piyapat/mssql-mcp-server",
+      "observedVersion": "2.0.3"
+    },
+    "atlassian": {
+      "label": "Jira and Confluence",
+      "transport": "stdio",
+      "adapterStatus": "public",
+      "sources": [
+        {
+          "kind": "adapter",
+          "url": "https://github.com/sooperset/mcp-atlassian"
+        },
+        {
+          "kind": "service",
+          "url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/"
+        },
+        {
+          "kind": "service",
+          "url": "https://developer.atlassian.com/cloud/confluence/rest/v2/intro/"
+        }
+      ],
+      "eager": false,
+      "package": "mcp-atlassian",
+      "observedVersion": "0.24.7"
+    },
+    "bitrix24": {
+      "label": "Bitrix24 REST",
+      "transport": "stdio",
+      "adapterStatus": "public",
+      "sources": [
+        {
+          "kind": "adapter",
+          "url": "https://github.com/bit2beat/bitrix24-mcp"
+        },
+        {
+          "kind": "service",
+          "url": "https://apidocs.bitrix24.com/"
+        }
+      ],
+      "eager": false,
+      "enabledTools": [
+        "b24_test_connection",
+        "b24_crm_list",
+        "b24_crm_get",
+        "b24_crm_fields",
+        "b24_read_entity_types",
+        "b24_read_pipelines",
+        "b24_read_custom_fields",
+        "b24_read_automations",
+        "b24_read_product_catalog",
+        "b24_tasks_list",
+        "b24_tasks_get",
+        "b24_users_list",
+        "b24_departments_list",
+        "b24_disk_storages",
+        "b24_disk_folder_list",
+        "b24_disk_file_get",
+        "b24_calendar_list",
+        "b24_groups_list",
+        "b24_bizproc_list",
+        "b24_telephony_calls",
+        "b24_products_list",
+        "b24_products_get",
+        "b24_products_sections"
+      ],
+      "observedVersion": "db97cb41e747",
+      "localVariation": true
+    },
+    "shadcn": {
+      "label": "shadcn/ui",
+      "transport": "stdio",
+      "adapterStatus": "public",
+      "sources": [
+        {
+          "kind": "adapter",
+          "url": "https://github.com/shadcn-ui/ui"
+        },
+        {
+          "kind": "adapter",
+          "url": "https://ui.shadcn.com/docs/mcp"
+        }
+      ],
+      "eager": false,
+      "package": "shadcn",
+      "observedVersion": "4.24.1"
+    },
+    "ssh": {
+      "label": "SSH and SFTP",
+      "transport": "stdio",
+      "adapterStatus": "public",
+      "sources": [
+        {
+          "kind": "adapter",
+          "url": "https://github.com/tufantunc/ssh-mcp"
+        },
+        {
+          "kind": "service",
+          "url": "https://www.openssh.org/manual.html"
+        }
+      ],
+      "eager": false,
+      "enabledTools": [
+        "list-connections",
+        "list-sessions",
+        "read-command",
+        "sftp-list",
+        "sftp-download"
+      ],
+      "package": "ssh-mcp",
+      "observedVersion": "2.30.0"
+    }
+  }
+}

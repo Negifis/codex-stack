@@ -1,0 +1,5 @@
+# Opt-in: V2 does not enforce the V1 agent depth limit.
+[features.multi_agent_v2]
+enabled = true
+expose_spawn_agent_model_overrides = true
+wait_agent_enabled = true

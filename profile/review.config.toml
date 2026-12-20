@@ -1,0 +1,11 @@
+model = "gpt-6.2-sol"
+model_reasoning_effort = "high"
+service_tier = "default"
+sandbox_mode = "read-only"
+
+[agents]
+enabled = false
+max_depth = 0
+
+[features.multi_agent_v2]
+enabled = false

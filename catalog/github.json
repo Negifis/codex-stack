@@ -1,0 +1,325 @@
+{
+  "checked": "2026-12-20",
+  "sources": {
+    "1c-syntax-helper": {
+      "url": "https://github.com/Antonio1C/1c-syntax-helper-mcp",
+      "branch": "main",
+      "observedHead": "39c9a81335bb330220e1f1e7f4cdb925dde01269"
+    },
+    "agent-patterns": {
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "branch": "main",
+      "observedHead": "d58092ecba03def44ffe690bd7deeecef6f01a07"
+    },
+    "amo-crm": {
+      "url": "https://github.com/MissiaL/amo-crm-api",
+      "branch": "main",
+      "observedHead": "f1bcba0fde8ad172f4562acd7135d6e6586ff942"
+    },
+    "anthropic-skills": {
+      "url": "https://github.com/anthropics/skills",
+      "branch": "main",
+      "observedHead": "c82f95bc9d46711013adb11f692bcd915f559ce0"
+    },
+    "anti-ai-rhetoric": {
+      "url": "https://github.com/matteoroversi/anti-ai-rhetoric",
+      "branch": "main",
+      "observedHead": "88eb46e245b1ffe819dfe03bb48bfd3ef5ba5506"
+    },
+    "ast-grep": {
+      "url": "https://github.com/ast-grep/ast-grep",
+      "branch": "main",
+      "observedHead": "29361a498faac4ed3399209656d3772f38501548"
+    },
+    "atlassian": {
+      "url": "https://github.com/sooperset/mcp-atlassian",
+      "branch": "main",
+      "observedHead": "e6a11a5ef4545895d3faced186ab15404ba8b349"
+    },
+    "avoid-ai-writing": {
+      "url": "https://github.com/conorbronsdon/avoid-ai-writing",
+      "branch": "main",
+      "observedHead": "e65f9c29fcaea67f3f60f3a868e3facf2f37dd97"
+    },
+    "b24-dev-mcp": {
+      "url": "https://github.com/bitrix24/mcp-rest-doc",
+      "branch": "main",
+      "observedHead": "ed332fe12a9cbed602572aeacecea17ed3d2d0cd"
+    },
+    "bitrix24": {
+      "url": "https://github.com/bit2beat/bitrix24-mcp",
+      "branch": "main",
+      "observedHead": "db97cb41e747d9848e9fa35b62b88a535542c544"
+    },
+    "bsl-ls": {
+      "url": "https://github.com/1c-syntax/bsl-language-server",
+      "branch": "develop",
+      "observedHead": "d8bdb2ce4b8bdaaf901a2f3b8159808b89393589"
+    },
+    "cc-codex": {
+      "url": "https://github.com/openai/codex-plugin-cc",
+      "branch": "main",
+      "observedHead": "db52e28f4d9ded852ab3942cea316258ae4ef346"
+    },
+    "checkout": {
+      "url": "https://github.com/actions/checkout",
+      "branch": "main",
+      "observedHead": "f548e57e544e1ff5a4c46bf1e1b8685f8e4a348a"
+    },
+    "chrome-devtools": {
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "branch": "main",
+      "observedHead": "a14ac44b81cbfbdd98be13913bcfa86859a15a2c"
+    },
+    "claude-plugins": {
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "branch": "main",
+      "observedHead": "c9308d8f85c0dd11919e9c9620743e5246980241"
+    },
+    "codebase-memory": {
+      "url": "https://github.com/DeusData/codebase-memory-mcp",
+      "branch": "main",
+      "observedHead": "4adccdca5e0a9d03a48aeadff3a3fbf48b5232ff"
+    },
+    "codex": {
+      "url": "https://github.com/openai/codex",
+      "branch": "main",
+      "observedHead": "ad29dc197acc3e38c27f01969b6826214825e188"
+    },
+    "context7": {
+      "url": "https://github.com/upstash/context7",
+      "branch": "master",
+      "observedHead": "c06841ef69327d3007203e249266ce7597d96f79"
+    },
+    "copywriting": {
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "branch": "main",
+      "observedHead": "90606af73c0848bc7d86e011a2e305c83961e0b3"
+    },
+    "cowork": {
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "branch": "main",
+      "observedHead": "cda82fc853026cda5cfac488ea6d931cf5c89859"
+    },
+    "drawio": {
+      "url": "https://github.com/Agents365-ai/drawio-skill",
+      "branch": "main",
+      "observedHead": "bb6b351ea78e1ec8d97590050b3cd31cf2718df4"
+    },
+    "drawio-mcp": {
+      "url": "https://github.com/jgraph/drawio-mcp",
+      "branch": "main",
+      "observedHead": "343eb86d3b5639ee9c37a9ce9dc63feec1797b28"
+    },
+    "duckdb": {
+      "url": "https://github.com/motherduckdb/mcp-server-motherduck",
+      "branch": "main",
+      "observedHead": "181ad176d09993b10d6aa6073810a30fe12623db"
+    },
+    "exa": {
+      "url": "https://github.com/exa-labs/exa-mcp-server",
+      "branch": "main",
+      "observedHead": "54f2e2d196b21b4cfc6d6464aed220cdb7b16752"
+    },
+    "geo": {
+      "url": "https://github.com/bytefer/geo-seo-codex",
+      "branch": "main",
+      "observedHead": "23de8237b20abd9a8347a3aa02cd7807ff84b740"
+    },
+    "gh": {
+      "url": "https://github.com/cli/cli",
+      "branch": "trunk",
+      "observedHead": "c74e78b8edd6d50cc41e4db2be4865513e43ee9b"
+    },
+    "git": {
+      "url": "https://github.com/git/git",
+      "branch": "master",
+      "observedHead": "2b8f67cf026274450a444a363100d33b45040298"
+    },
+    "gitlab": {
+      "url": "https://github.com/zereight/gitlab-mcp",
+      "branch": "main",
+      "observedHead": "1705065d67779608cb4f89a8bfe8fc837818f27c"
+    },
+    "gitleaks": {
+      "url": "https://github.com/gitleaks/gitleaks",
+      "branch": "master",
+      "observedHead": "5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c"
+    },
+    "grafana": {
+      "url": "https://github.com/grafana/mcp-grafana",
+      "branch": "main",
+      "observedHead": "bcf087c4fed4e91889d76d81a54f5e70d4884b42"
+    },
+    "impeccable": {
+      "url": "https://github.com/pbakaus/impeccable",
+      "branch": "main",
+      "observedHead": "ba1ff6f68a9f5ac8b0ef3275214765a0ec41a83f"
+    },
+    "infostyle": {
+      "url": "https://github.com/artgas1/infostyle-skill",
+      "branch": "main",
+      "observedHead": "623322d47ddf0bf10dc1208ed6de0d64856d4a38"
+    },
+    "kubernetes": {
+      "url": "https://github.com/containers/kubernetes-mcp-server",
+      "branch": "main",
+      "observedHead": "13e7b3f5560d2f5960bc92218f1fc411997e0c4d"
+    },
+    "lazycodex": {
+      "url": "https://github.com/code-yeongyu/lazycodex",
+      "branch": "main",
+      "observedHead": "415afe95cd4ba3909df0182ce46925340c5adc4d"
+    },
+    "marketing": {
+      "url": "https://github.com/superamped/ai-marketing-skills",
+      "branch": "main",
+      "observedHead": "5d01d5428862c4d2c2ffb86338088886c6b0f97f"
+    },
+    "mssql": {
+      "url": "https://github.com/PiyapatRag/mssql-mcp-server",
+      "branch": "main",
+      "observedHead": "f9cab9bd64ef8188afee638c6ac0b267180e73e8"
+    },
+    "node": {
+      "url": "https://github.com/nodejs/node",
+      "branch": "main",
+      "observedHead": "5e1f13f645dd27b973bd796a9566eda616ad08b3"
+    },
+    "nomad": {
+      "url": "https://github.com/suyash1603/nomad-mcp-server",
+      "branch": "main",
+      "observedHead": "927fef741a2bf6c291ffe139a6e8967857483f78"
+    },
+    "notebooklm": {
+      "url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli",
+      "branch": "main",
+      "observedHead": "1306f19217861b34c36a0f40e45d1f8668c6ef38"
+    },
+    "obsidian": {
+      "url": "https://github.com/greg-asher/codex-obsidian",
+      "branch": "main",
+      "observedHead": "4a00f0f3ade056563f617f68db34cf730684ad95"
+    },
+    "openai-plugins": {
+      "url": "https://github.com/openai/plugins",
+      "branch": "main",
+      "observedHead": "9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4"
+    },
+    "openai-skills": {
+      "url": "https://github.com/openai/skills",
+      "branch": "main",
+      "observedHead": "49f948faa9258a0c61caceaf225e179651397431"
+    },
+    "playwright": {
+      "url": "https://github.com/microsoft/playwright",
+      "branch": "main",
+      "observedHead": "0aa8d818af7c5eb97223bfcebdbf34b10fa8f969"
+    },
+    "powershell": {
+      "url": "https://github.com/PowerShell/PowerShell",
+      "branch": "master",
+      "observedHead": "6460b241f9291c850a0df92000b3544191739748"
+    },
+    "proxmox": {
+      "url": "https://github.com/GethosTheWalrus/proxmox-mcp",
+      "branch": "main",
+      "observedHead": "85018825aa6549a225306db4167c49faf865b627"
+    },
+    "ripgrep": {
+      "url": "https://github.com/BurntSushi/ripgrep",
+      "branch": "master",
+      "observedHead": "3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f"
+    },
+    "ru-text": {
+      "url": "https://github.com/talkstream/ru-text",
+      "branch": "main",
+      "observedHead": "5b9fb435921d30e21adb5adb7103dcf64584b59c"
+    },
+    "sendbird": {
+      "url": "https://github.com/sendbird/codex-marketplace",
+      "branch": "main",
+      "observedHead": "0305e8da4798a10144c549abaedefd98e8df48a9"
+    },
+    "serena": {
+      "url": "https://github.com/oraios/serena",
+      "branch": "main",
+      "observedHead": "15c49a362957deeb31adacabe482ec1e32b1667c"
+    },
+    "setup-python": {
+      "url": "https://github.com/actions/setup-python",
+      "branch": "main",
+      "observedHead": "bb5e5575e12eb054fcabfc659449102a2e4d0c9d"
+    },
+    "shadcn": {
+      "url": "https://github.com/shadcn-ui/ui",
+      "branch": "main",
+      "observedHead": "b37b8de86abf8da35698ac8a0249118959330ed6"
+    },
+    "ssh": {
+      "url": "https://github.com/tufantunc/ssh-mcp",
+      "branch": "main",
+      "observedHead": "1913f79aa129838c6b8ccee6653f3fd777a8ea88"
+    },
+    "stack-origin": {
+      "url": "https://github.com/Negifis/claude-code-stack",
+      "branch": "main",
+      "observedHead": "5310f797208af6462dad48eb944869c92a1edf14"
+    },
+    "superpowers": {
+      "url": "https://github.com/obra/superpowers",
+      "branch": "main",
+      "observedHead": "522986dabe61efd8bee711a6ffe30df679cf6195"
+    },
+    "team-mode": {
+      "url": "https://github.com/oil-oil/codex-team-mode",
+      "branch": "main",
+      "observedHead": "fb7eb231a8bb27fd4a3eac42c8f79f1626ca0e86"
+    },
+    "tilda": {
+      "url": "https://github.com/JHamidun/claude-skill-tilda",
+      "branch": "main",
+      "observedHead": "31eefb5e9b5d14d17a77336aba0de21d0433dd7d"
+    },
+    "tokenade": {
+      "url": "https://github.com/pi-infected/tokenade",
+      "branch": "main",
+      "observedHead": "a3c07953fc71ca9e38d80735465674a35a458a9e"
+    },
+    "tokeneconomizer": {
+      "url": "https://github.com/microsoft/TokenEconomizer",
+      "branch": "main",
+      "observedHead": "7cdeb264383e9600445b1d86a6d5a4304a540ead"
+    },
+    "ts-server": {
+      "url": "https://github.com/typescript-language-server/typescript-language-server",
+      "branch": "master",
+      "observedHead": "636002ef881026440c0c9df4168123e9e15a3764"
+    },
+    "typesafe": {
+      "url": "https://github.com/typesafe-ai/skills",
+      "branch": "main",
+      "observedHead": "302eea662c54bca6730873fe245bec1d69ebc23d"
+    },
+    "typescript": {
+      "url": "https://github.com/microsoft/TypeScript",
+      "branch": "main",
+      "observedHead": "fa381208a351c8293d38ea796aed80374e92b87a"
+    },
+    "uv": {
+      "url": "https://github.com/astral-sh/uv",
+      "branch": "main",
+      "observedHead": "ddcca5d28fd71fe7c9a8848c5e1acbc192604e6b"
+    },
+    "v8std": {
+      "url": "https://github.com/zeegin/v8std",
+      "branch": "main",
+      "observedHead": "6c497cf100eee9a7b8b49834789250c1d3146f4b"
+    },
+    "zabbix": {
+      "url": "https://github.com/mpeirone/zabbix-mcp-server",
+      "branch": "main",
+      "observedHead": "0722f48ef6c3a98395cdb2b86d4eaabcecf9914f"
+    }
+  }
+}

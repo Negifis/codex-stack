@@ -1,0 +1,49 @@
+{
+  "chrome-devtools": {
+    "scope": "direct",
+    "provision": "opt-in",
+    "source": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "package": "chrome-devtools-mcp"
+  },
+  "context7": {
+    "scope": "direct",
+    "provision": "opt-in",
+    "source": "https://github.com/upstash/context7"
+  },
+  "node_repl": {
+    "scope": "direct",
+    "provision": "host",
+    "source": "https://learn.chatgpt.com/docs/plugins"
+  },
+  "jev-workflow": {
+    "scope": "direct",
+    "provision": "local",
+    "source": "https://opencode.ai/docs/console/go/"
+  },
+  "code-mode": {
+    "scope": "direct",
+    "provision": "local",
+    "source": null
+  },
+  "figma": {
+    "scope": "figma",
+    "provision": "profile",
+    "source": "https://developers.figma.com/docs/figma-mcp-server/"
+  },
+  "openaiDeveloperDocs": {
+    "scope": "openai-docs",
+    "provision": "profile",
+    "source": "https://developers.openai.com/learn/docs-mcp"
+  },
+  "gitlab": {
+    "scope": "gitlab",
+    "provision": "opt-in",
+    "source": "https://docs.gitlab.com/user/model_context_protocol/mcp_server/"
+  },
+  "notebooklm-mcp": {
+    "scope": "notebook",
+    "provision": "profile",
+    "source": "https://github.com/jacob-bd/gemini-notebook-mcp-cli",
+    "package": "notebooklm-mcp-cli"
+  }
+}

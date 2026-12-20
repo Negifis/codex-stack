@@ -1,0 +1,14 @@
+{
+  "openai-codex": {
+    "source": "cc-codex",
+    "observedLocalRevision": "db52e28f4d9ded852ab3942cea316258ae4ef346"
+  },
+  "claude-plugins-official": {
+    "source": "claude-plugins",
+    "observedLocalRevision": "3b600518a637492d37c9877aeb49c2a55d939c04"
+  },
+  "sendbird": {
+    "source": "sendbird",
+    "observedLocalRevision": "b614ba66b8194f71a4c5e64c916a91fc2f8ee600"
+  }
+}

@@ -1,0 +1,373 @@
+[
+  {
+    "name": "finance-1",
+    "market": "account-managed",
+    "enabled": true,
+    "method": "private-slot",
+    "source": null
+  },
+  {
+    "name": "finance-2",
+    "market": "account-managed",
+    "enabled": true,
+    "method": "private-slot",
+    "source": null
+  },
+  {
+    "name": "git-service-1",
+    "market": "account-managed",
+    "enabled": true,
+    "method": "private-slot",
+    "source": null
+  },
+  {
+    "name": "messaging-1",
+    "market": "account-managed",
+    "enabled": true,
+    "method": "private-slot",
+    "source": null
+  },
+  {
+    "name": "messaging-2",
+    "market": "account-managed",
+    "enabled": true,
+    "method": "private-slot",
+    "source": null
+  },
+  {
+    "name": "travel-1",
+    "market": "account-managed",
+    "enabled": true,
+    "method": "private-slot",
+    "source": null
+  },
+  {
+    "name": "travel-2",
+    "market": "account-managed",
+    "enabled": true,
+    "method": "private-slot",
+    "source": null
+  },
+  {
+    "name": "design",
+    "market": "claude-cowork",
+    "enabled": false,
+    "observedVersion": "1.2.0",
+    "method": "external",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/tree/main/design"
+  },
+  {
+    "name": "claude-code-setup",
+    "market": "claude-plugins-official",
+    "enabled": false,
+    "observedVersion": "1.0.1",
+    "method": "external",
+    "source": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup"
+  },
+  {
+    "name": "code-simplifier",
+    "market": "claude-plugins-official",
+    "enabled": false,
+    "observedVersion": "1.0.0",
+    "method": "external",
+    "source": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/code-simplifier"
+  },
+  {
+    "name": "context7",
+    "market": "claude-plugins-official",
+    "enabled": false,
+    "observedVersion": null,
+    "method": "external",
+    "source": "https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/context7"
+  },
+  {
+    "name": "frontend-design",
+    "market": "claude-plugins-official",
+    "enabled": false,
+    "observedVersion": "1.1.1",
+    "method": "external",
+    "source": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/frontend-design"
+  },
+  {
+    "name": "browser",
+    "market": "openai-bundled",
+    "enabled": true,
+    "observedVersion": "26.1215.41732",
+    "method": "host",
+    "source": "https://learn.chatgpt.com/docs/plugins"
+  },
+  {
+    "name": "chrome",
+    "market": "openai-bundled",
+    "enabled": true,
+    "observedVersion": "26.1215.41732",
+    "method": "host",
+    "source": "https://learn.chatgpt.com/docs/plugins"
+  },
+  {
+    "name": "codex-app-tools",
+    "market": "openai-bundled",
+    "enabled": true,
+    "observedVersion": "26.1215.41732",
+    "method": "host",
+    "source": "https://learn.chatgpt.com/docs/plugins"
+  },
+  {
+    "name": "computer-use",
+    "market": "openai-bundled",
+    "enabled": true,
+    "observedVersion": "26.1215.41732",
+    "method": "host",
+    "source": "https://learn.chatgpt.com/docs/plugins"
+  },
+  {
+    "name": "plan",
+    "market": "openai-bundled",
+    "enabled": true,
+    "observedVersion": "0.45.2",
+    "method": "host",
+    "source": "https://learn.chatgpt.com/docs/plugins"
+  },
+  {
+    "name": "unified-computer-use",
+    "market": "openai-bundled",
+    "enabled": true,
+    "observedVersion": "26.1215.41732",
+    "method": "host",
+    "source": "https://learn.chatgpt.com/docs/plugins"
+  },
+  {
+    "name": "visualize",
+    "market": "openai-bundled",
+    "enabled": true,
+    "observedVersion": "1.1.0",
+    "method": "host",
+    "source": "https://learn.chatgpt.com/docs/plugins"
+  },
+  {
+    "name": "codex",
+    "market": "openai-codex",
+    "enabled": false,
+    "observedVersion": "1.0.6",
+    "method": "external",
+    "source": "https://github.com/openai/codex-plugin-cc"
+  },
+  {
+    "name": "Context7",
+    "market": "openai-curated-remote",
+    "enabled": true,
+    "observedVersion": "1.0.0",
+    "method": "directory",
+    "source": "https://github.com/upstash/context7"
+  },
+  {
+    "name": "Mobbin",
+    "market": "openai-curated-remote",
+    "enabled": true,
+    "observedVersion": "1.5.0",
+    "method": "directory",
+    "source": "https://mobbin.com/blog/how-to-use-mobbin-mcp"
+  },
+  {
+    "name": "defense-factory",
+    "market": "openai-curated-remote",
+    "enabled": true,
+    "observedVersion": "0.1.19",
+    "source": "https://github.com/openai/plugins/tree/main/plugins/defense-factory",
+    "method": "remote"
+  },
+  {
+    "name": "figma",
+    "market": "openai-curated-remote",
+    "enabled": true,
+    "observedVersion": "28.0.0",
+    "source": "https://github.com/openai/plugins/tree/main/plugins/figma",
+    "method": "remote"
+  },
+  {
+    "name": "github",
+    "market": "openai-curated-remote",
+    "enabled": true,
+    "observedVersion": "0.1.13-77c10e110b37",
+    "source": "https://github.com/openai/plugins/tree/main/plugins/github",
+    "method": "remote"
+  },
+  {
+    "name": "gmail",
+    "market": "openai-curated-remote",
+    "enabled": true,
+    "observedVersion": "0.1.10",
+    "source": "https://github.com/openai/plugins/tree/main/plugins/gmail",
+    "method": "remote"
+  },
+  {
+    "name": "google-calendar",
+    "market": "openai-curated-remote",
+    "enabled": true,
+    "observedVersion": "1.2.7",
+    "source": "https://github.com/openai/plugins/tree/main/plugins/google-calendar",
+    "method": "remote"
+  },
+  {
+    "name": "google-contacts",
+    "market": "openai-curated-remote",
+    "enabled": true,
+    "observedVersion": "1.0.0",
+    "source": "https://learn.chatgpt.com/docs/plugins",
+    "service": "https://developers.google.com/people/v1/contacts",
+    "method": "remote"
+  },
+  {
+    "name": "google-drive",
+    "market": "openai-curated-remote",
+    "enabled": true,
+    "observedVersion": "0.1.32",
+    "source": "https://github.com/openai/plugins/tree/main/plugins/google-drive",
+    "method": "remote"
+  },
+  {
+    "name": "openai-templates",
+    "market": "openai-curated-remote",
+    "enabled": true,
+    "observedVersion": "0.1.1",
+    "source": "https://learn.chatgpt.com/docs/plugins",
+    "method": "remote"
+  },
+  {
+    "name": "pages",
+    "market": "openai-curated-remote",
+    "enabled": true,
+    "observedVersion": "0.1.50",
+    "source": "https://learn.chatgpt.com/docs/plugins",
+    "method": "remote"
+  },
+  {
+    "name": "plugin-creator",
+    "market": "openai-curated-remote",
+    "enabled": true,
+    "observedVersion": "0.1.28",
+    "source": "https://learn.chatgpt.com/docs/plugins",
+    "method": "remote"
+  },
+  {
+    "name": "plugin-management",
+    "market": "openai-curated-remote",
+    "enabled": true,
+    "observedVersion": "0.1.2-proactive.1",
+    "source": "https://learn.chatgpt.com/docs/plugins",
+    "method": "remote"
+  },
+  {
+    "name": "product-design",
+    "market": "openai-curated-remote",
+    "enabled": true,
+    "observedVersion": "0.1.57",
+    "source": "https://github.com/openai/plugins/tree/main/plugins/product-design",
+    "method": "remote"
+  },
+  {
+    "name": "sales",
+    "market": "openai-curated-remote",
+    "enabled": true,
+    "observedVersion": "1.1.7",
+    "source": "https://learn.chatgpt.com/docs/plugins",
+    "method": "remote"
+  },
+  {
+    "name": "sites",
+    "market": "openai-curated-remote",
+    "enabled": true,
+    "observedVersion": "1.1.7",
+    "source": "https://learn.chatgpt.com/docs/plugins",
+    "method": "remote"
+  },
+  {
+    "name": "video-tool",
+    "market": "openai-curated-remote",
+    "enabled": true,
+    "observedVersion": "0.3.6",
+    "source": "https://learn.chatgpt.com/docs/plugins",
+    "method": "remote"
+  },
+  {
+    "name": "visualize",
+    "market": "openai-curated-remote",
+    "enabled": true,
+    "observedVersion": "1.1.1",
+    "source": "https://learn.chatgpt.com/docs/plugins",
+    "method": "remote"
+  },
+  {
+    "name": "work-pets",
+    "market": "openai-curated-remote",
+    "enabled": true,
+    "observedVersion": "0.1.10",
+    "source": "https://learn.chatgpt.com/docs/plugins",
+    "method": "remote"
+  },
+  {
+    "name": "write-like-me",
+    "market": "openai-curated-remote",
+    "enabled": true,
+    "observedVersion": "0.1.1",
+    "source": "https://learn.chatgpt.com/docs/plugins",
+    "method": "remote"
+  },
+  {
+    "name": "documents",
+    "market": "openai-primary-runtime",
+    "enabled": true,
+    "observedVersion": "26.1218.11356",
+    "method": "host",
+    "source": "https://learn.chatgpt.com/docs/plugins"
+  },
+  {
+    "name": "pdf",
+    "market": "openai-primary-runtime",
+    "enabled": true,
+    "observedVersion": "26.1218.11356",
+    "method": "host",
+    "source": "https://learn.chatgpt.com/docs/plugins"
+  },
+  {
+    "name": "presentations",
+    "market": "openai-primary-runtime",
+    "enabled": true,
+    "observedVersion": "26.1218.11356",
+    "method": "host",
+    "source": "https://learn.chatgpt.com/docs/plugins"
+  },
+  {
+    "name": "spreadsheets",
+    "market": "openai-primary-runtime",
+    "enabled": true,
+    "observedVersion": "26.1218.11356",
+    "method": "host",
+    "source": "https://learn.chatgpt.com/docs/plugins"
+  },
+  {
+    "name": "template-creator",
+    "market": "openai-primary-runtime",
+    "enabled": true,
+    "observedVersion": "26.1218.11356",
+    "method": "host",
+    "source": "https://learn.chatgpt.com/docs/plugins"
+  },
+  {
+    "name": "cc",
+    "market": "sendbird",
+    "enabled": false,
+    "observedVersion": "2.1.0",
+    "method": "external",
+    "source": "https://github.com/sendbird/codex-marketplace"
+  },
+  {
+    "name": "tokeneconomizer",
+    "market": "tokeneconomizer",
+    "enabled": true,
+    "observedVersion": "0.1.0",
+    "method": "adapter",
+    "source": "https://github.com/microsoft/TokenEconomizer",
+    "portableMarket": "tokeneconomizer-codex-windows"
+  }
+]

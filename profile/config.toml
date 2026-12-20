@@ -1,0 +1,54 @@
+# Portable profile. No project trust, tool approvals or credentials.
+model = "gpt-6.3-astra"
+model_reasoning_effort = "persistent"
+model_reasoning_summary = "auto"
+model_verbosity = "medium"
+plan_mode_reasoning_effort = "high"
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+project_doc_max_bytes = 32768
+review_model = "gpt-6.2-sol"
+personality = "friendly"
+approvals_reviewer = "auto_review"
+service_tier = "default"
+
+[features]
+prefer_mxc = true
+hooks = true
+memories = true
+
+[agents]
+enabled = true
+default_subagent_model = "gpt-6.2-sol"
+default_subagent_reasoning_effort = "low"
+max_concurrent_threads_per_session = 4
+max_depth = 1
+
+[feedback]
+enabled = false
+
+[memories]
+generate_memories = true
+use_memories = true
+
+[windows]
+sandbox = "elevated"
+
+[sandbox_workspace_write]
+network_access = false
+
+[desktop]
+integratedTerminalShell = "powershell"
+localeOverride = "ru-RU"
+runCodexInWindowsSubsystemForLinux = false
+reviewDelivery = "inline"
+show-context-window-usage = true
+notifications-turn-mode = "always"
+open-local-url-in-target-preference = "external-browser"
+conversationDetailMode = "STEPS_COMMANDS"
+enabled-reasoning-efforts = ["low", "medium", "high", "xhigh", "ultra", "max"]
+external-agent-import-sync-enabled = false
+autoArchiveAfterDays = 90
+
+[shell_environment_policy]
+inherit = "core"

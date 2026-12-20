@@ -1,0 +1,187 @@
+{
+  "Mobbin": [
+    "best-practices",
+    "plain-writing",
+    "redesign-screen",
+    "search"
+  ],
+  "codex-system": [
+    "create-statusline",
+    "imagegen",
+    "openai-docs",
+    "review-agent",
+    "skill-creator",
+    "skill-installer"
+  ],
+  "computer-use": [
+    "computer-use"
+  ],
+  "defense-factory": [
+    "assess-patch-risk",
+    "attack-path-analysis",
+    "check-skills",
+    "cloud-findings",
+    "codex-security-cloud",
+    "deep-security-scan",
+    "define-security-policy",
+    "finding-discovery",
+    "fix-finding",
+    "local-deep-security-scan",
+    "local-security-diff-scan",
+    "local-security-scan",
+    "optimize-container",
+    "propose-security-hardening",
+    "publish-findings",
+    "resolve-dependency-alert",
+    "security-diff-scan",
+    "security-scan",
+    "threat-model",
+    "threat-model-visualize",
+    "track-findings",
+    "triage-finding",
+    "validation",
+    "verify-fix",
+    "vulnerability-writeup"
+  ],
+  "documents": [
+    "documents"
+  ],
+  "figma": [
+    "figma-3d-transforms",
+    "figma-add-prototyping",
+    "figma-code-connect",
+    "figma-code-workflows",
+    "figma-create-new-file",
+    "figma-design-to-code",
+    "figma-generate-design",
+    "figma-generate-diagram",
+    "figma-generate-library",
+    "figma-generative-plugins",
+    "figma-implement-motion",
+    "figma-shaders",
+    "figma-spec",
+    "figma-swiftui",
+    "figma-use",
+    "figma-use-figjam",
+    "figma-use-motion",
+    "figma-use-slides",
+    "figma-weave-workflows"
+  ],
+  "google-drive": [
+    "google-docs",
+    "google-drive",
+    "google-drive-comments",
+    "google-sheets",
+    "google-slides"
+  ],
+  "openai-templates": [
+    "artifact-template-analytics-dashboard",
+    "artifact-template-business-review",
+    "artifact-template-design-report",
+    "artifact-template-experiment-analysis",
+    "artifact-template-financial-budget",
+    "artifact-template-investment-committee-memo",
+    "artifact-template-legal-memorandum",
+    "artifact-template-market-trends-report",
+    "artifact-template-minimal-letterhead",
+    "artifact-template-operating-calendar",
+    "artifact-template-operating-review",
+    "artifact-template-project-kickoff",
+    "artifact-template-project-tracker",
+    "artifact-template-sales-pipeline",
+    "artifact-template-simple-dark-mode",
+    "artifact-template-simple-light-mode",
+    "artifact-template-strategy-memorandum",
+    "artifact-template-system-design",
+    "artifact-template-team-alignment",
+    "artifact-template-three-statement-forecast"
+  ],
+  "pages": [
+    "maintain-space",
+    "manage-schedules",
+    "organize-space",
+    "page-comments",
+    "write-page"
+  ],
+  "pdf": [
+    "pdf"
+  ],
+  "plan": [
+    "plan"
+  ],
+  "plugin-creator": [
+    "create-plugin",
+    "prepare-plugin-submission",
+    "update-plugin"
+  ],
+  "plugin-management": [
+    "plugin-management"
+  ],
+  "presentations": [
+    "Presentations"
+  ],
+  "product-design": [
+    "audit",
+    "design-qa",
+    "get-context",
+    "ideate",
+    "image-to-code",
+    "index",
+    "research",
+    "share",
+    "url-to-code",
+    "user-context"
+  ],
+  "sales": [
+    "analyze-account-signals",
+    "build-business-case",
+    "build-competitive-brief",
+    "demo-exec-and-seller-dash",
+    "enrich-company-and-contact-data",
+    "find-customer-quotes",
+    "find-key-internal-sources",
+    "follow-up-after-call",
+    "get-rep-call-feedback",
+    "index",
+    "plan-deal-strategy",
+    "prepare-for-meeting",
+    "review-forecast",
+    "review-rep-call-trends",
+    "sales-company-research",
+    "sales-leadership-dashboard",
+    "sales-presentations",
+    "seller-account-dashboard"
+  ],
+  "sites": [
+    "sites",
+    "sites-remix"
+  ],
+  "spreadsheets": [
+    "Spreadsheets",
+    "excel-live-control"
+  ],
+  "template-creator": [
+    "template-creator"
+  ],
+  "tokeneconomizer": [
+    "config",
+    "microskills",
+    "repos",
+    "status",
+    "toolprune"
+  ],
+  "video-tool": [
+    "video-understanding"
+  ],
+  "visualize": [
+    "visualize"
+  ],
+  "work-pets": [
+    "create-pet",
+    "pets",
+    "update-pet"
+  ],
+  "write-like-me": [
+    "write-like-me"
+  ]
+}

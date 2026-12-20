@@ -1,0 +1,10 @@
+name = "docs-researcher"
+description = "Use when a task needs documentation-backed verification of APIs, version-specific behavior, or framework options."
+model = "gpt-6-luna"
+model_reasoning_effort = "low"
+sandbox_mode = "read-only"
+developer_instructions = "Take only the assigned question. Read and analyze without editing, publishing, contacting anyone or spawning agents. Prefer current first-party documentation for the exact installed version. Cite the supported contract and identify any behavior inferred only from local evidence. Return the evidence, its limitations and the smallest actionable recommendation to the lead."
+
+[mcp_servers.openaiDeveloperDocs]
+url = "https://developers.openai.com/mcp"
+enabled = true

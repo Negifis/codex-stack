@@ -1,0 +1,613 @@
+{
+  "format": 1,
+  "files": {
+    ".claude-plugin/marketplace.json": [
+      [2, 1, [
+        [2, 26, 0, "-codex-windows"]
+      ]],
+      [6, 1, [
+        [6, 33, 60, " for Windows Codex, built from pinned Microsoft upstream"]
+      ]],
+      [10, 2, [
+        [10, 19, 6, "tokeneconomizer"],
+        [11, 22, 138, "Local usage accounting, repository micro-skills, and tool-pruning proposals"]
+      ]]
+    ],
+    "tokeneconomizer/.codex-plugin/plugin.json": [
+      [4, 1, [
+        [4, 18, 355, "Windows Codex adapter for TokenEconomizer: local usage accounting, repository micro-skills, and tool-pruning proposals"]
+      ]]
+    ],
+    "tokeneconomizer/codex-skills/config/SKILL.md": [
+      [16, 1, [
+        [16, 109, 0, "-codex-windows"]
+      ]],
+      [23, 1, [
+        [23, 20, 0, "I -S -B -"]
+      ]],
+      [29, 1, [
+        [29, 47, 0, "-codex-windows"]
+      ]],
+      [34, 1, [
+        [34, 96, 0, "-codex-windows"]
+      ]],
+      [36, 1, [
+        [36, 88, 0, "-codex-windows"]
+      ]]
+    ],
+    "tokeneconomizer/codex-skills/microskills/SKILL.md": [
+      [16, 1, [
+        [16, 109, 0, "-codex-windows"]
+      ]],
+      [23, 1, [
+        [23, 20, 0, "I -S -B -"]
+      ]],
+      [29, 1, [
+        [29, 47, 0, "-codex-windows"]
+      ]],
+      [34, 1, [
+        [34, 88, 0, "-codex-windows"]
+      ]]
+    ],
+    "tokeneconomizer/codex-skills/repos/SKILL.md": [
+      [16, 1, [
+        [16, 109, 0, "-codex-windows"]
+      ]],
+      [23, 1, [
+        [23, 20, 0, "I -S -B -"]
+      ]],
+      [29, 1, [
+        [29, 47, 0, "-codex-windows"]
+      ]],
+      [34, 1, [
+        [34, 120, 0, "-codex-windows"]
+      ]],
+      [36, 1, [
+        [36, 88, 0, "-codex-windows"]
+      ]],
+      [38, 1, [
+        [38, 19, 0, "-codex-windows"]
+      ]]
+    ],
+    "tokeneconomizer/codex-skills/status/SKILL.md": [
+      [16, 1, [
+        [16, 109, 0, "-codex-windows"]
+      ]],
+      [23, 1, [
+        [23, 20, 0, "I -S -B -"]
+      ]],
+      [29, 1, [
+        [29, 47, 0, "-codex-windows"]
+      ]],
+      [34, 1, [
+        [34, 88, 0, "-codex-windows"]
+      ]]
+    ],
+    "tokeneconomizer/codex-skills/toolprune/SKILL.md": [
+      [16, 1, [
+        [16, 109, 0, "-codex-windows"]
+      ]],
+      [23, 1, [
+        [23, 20, 0, "I -S -B -"]
+      ]],
+      [29, 1, [
+        [29, 47, 0, "-codex-windows"]
+      ]],
+      [32, 1, [
+        [32, 227, 312, ", explain that an explicit `toolprune apply` takes effect from the next session"]
+      ]],
+      [34, 1, [
+        [34, 140, 0, "-codex-windows"]
+      ]],
+      [36, 1, [
+        [36, 88, 0, "-codex-windows"]
+      ]]
+    ],
+    "tokeneconomizer/hooks/codex-hooks.json": [
+      [8, 2, [
+        [8, 24, 68, "exit 0"],
+        [9, 31, 249, "& { $pluginRoot = if ($env:PLUGIN_ROOT) { $env:PLUGIN_ROOT } elseif ($env:CLAUDE_PLUGIN_ROOT) { $env:CLAUDE_PLUGIN_ROOT } else { throw 'TokenEconomizer plugin root is missing' }; $hook = Join-Path $pluginRoot 'scripts/te_bootstrap.py' -ErrorAction Stop; $python = __TOKENECONOMIZER_PYTHON__; if (-not (Test-Path -LiteralPath $python -PathType Leaf)) { throw 'TokenEconomizer Python interpreter is missing' }; $hookArgs = @('-I', '-S', '-B', '-u', '-X', 'utf8', $hook, 'hook', '--host', 'codex'); if ($MyInvocation.ExpectingInput) { $OutputEncoding = [Console]::InputEncoding; $input | & $python @hookArgs } else { & $python @hookArgs }; exit $LASTEXITCODE }"]
+      ]],
+      [20, 2, [
+        [20, 24, 68, "exit 0"],
+        [21, 31, 249, "& { $pluginRoot = if ($env:PLUGIN_ROOT) { $env:PLUGIN_ROOT } elseif ($env:CLAUDE_PLUGIN_ROOT) { $env:CLAUDE_PLUGIN_ROOT } else { throw 'TokenEconomizer plugin root is missing' }; $hook = Join-Path $pluginRoot 'scripts/te_bootstrap.py' -ErrorAction Stop; $python = __TOKENECONOMIZER_PYTHON__; if (-not (Test-Path -LiteralPath $python -PathType Leaf)) { throw 'TokenEconomizer Python interpreter is missing' }; $hookArgs = @('-I', '-S', '-B', '-u', '-X', 'utf8', $hook, 'hook', '--host', 'codex'); if ($MyInvocation.ExpectingInput) { $OutputEncoding = [Console]::InputEncoding; $input | & $python @hookArgs } else { & $python @hookArgs }; exit $LASTEXITCODE }"]
+      ]],
+      [23, 12, []],
+      [44, 2, [
+        [44, 24, 68, "exit 0"],
+        [45, 31, 249, "& { $pluginRoot = if ($env:PLUGIN_ROOT) { $env:PLUGIN_ROOT } elseif ($env:CLAUDE_PLUGIN_ROOT) { $env:CLAUDE_PLUGIN_ROOT } else { throw 'TokenEconomizer plugin root is missing' }; $hook = Join-Path $pluginRoot 'scripts/te_bootstrap.py' -ErrorAction Stop; $python = __TOKENECONOMIZER_PYTHON__; if (-not (Test-Path -LiteralPath $python -PathType Leaf)) { throw 'TokenEconomizer Python interpreter is missing' }; $hookArgs = @('-I', '-S', '-B', '-u', '-X', 'utf8', $hook, 'hook', '--host', 'codex'); if ($MyInvocation.ExpectingInput) { $OutputEncoding = [Console]::InputEncoding; $input | & $python @hookArgs } else { & $python @hookArgs }; exit $LASTEXITCODE }"]
+      ]],
+      [56, 2, [
+        [56, 24, 68, "exit 0"],
+        [57, 31, 249, "& { $pluginRoot = if ($env:PLUGIN_ROOT) { $env:PLUGIN_ROOT } elseif ($env:CLAUDE_PLUGIN_ROOT) { $env:CLAUDE_PLUGIN_ROOT } else { throw 'TokenEconomizer plugin root is missing' }; $hook = Join-Path $pluginRoot 'scripts/te_bootstrap.py' -ErrorAction Stop; $python = __TOKENECONOMIZER_PYTHON__; if (-not (Test-Path -LiteralPath $python -PathType Leaf)) { throw 'TokenEconomizer Python interpreter is missing' }; $hookArgs = @('-I', '-S', '-B', '-u', '-X', 'utf8', $hook, 'hook', '--host', 'codex'); if ($MyInvocation.ExpectingInput) { $OutputEncoding = [Console]::InputEncoding; $input | & $python @hookArgs } else { & $python @hookArgs }; exit $LASTEXITCODE }"]
+      ]]
+    ],
+    "tokeneconomizer/lib/tokeneconomizer/microskills/envfacts.py": [
+      [502, 37, []],
+      [624, 1, [
+        "        self.facts = {k: EnvFact.from_dict(v) for k, v in d.get(\"facts\", {}).items()",
+        "                      if v.get(\"family\") != \"env_value\"}"
+      ]]
+    ],
+    "tokeneconomizer/lib/tokeneconomizer/plugin/README.md": [
+      [24, 1, []]
+    ],
+    "tokeneconomizer/lib/tokeneconomizer/plugin/cli.py": [
+      [40, 1, []],
+      [64, 1, [
+        [64, 38, 10, ""]
+      ]],
+      [312, 4, []],
+      [633, 84, []],
+      [793, 2, [
+        "    if (ctx.host.name not in sidecall.NO_SIDE_CALLS and",
+        "            {canonical(k) for k in updates} & {\"microskills\", \"loopguard\", \"droid_sidecall\"}",
+        "            and sidecall.resume(",
+        "                ctx.host.name, ctx.root)):"
+      ]],
+      [797, 1, [
+        "    if (ctx.host.name not in sidecall.NO_SIDE_CALLS",
+        "            and \"distiller\" in str(cur.get(\"microskills\", \"\"))):"
+      ]],
+      [1147, 11, []]
+    ],
+    "tokeneconomizer/lib/tokeneconomizer/plugin/config.py": [
+      [92, 6, []],
+      [128, 1, []],
+      [134, 1, [
+        [134, 27, 19, ""]
+      ]],
+      [248, 1, []],
+      [255, 1, []],
+      [401, 2, [
+        "        \"TE_HISTORY_DAYS\": \"history_days\", \"TE_HISTORY_DIRS\": \"history_dirs\"}"
+      ]]
+    ],
+    "tokeneconomizer/lib/tokeneconomizer/plugin/context.py": [
+      [3, 0, [
+        "import re"
+      ]],
+      [69, 1, [
+        "        ctx._configure()"
+      ]],
+      [85, 1, [
+        "            self._configure()",
+        "",
+        "    def _configure(self):",
+        "        if self.host.name == \"codex\" and self.config.toolprune == \"auto\":",
+        "            self.config.toolprune = \"propose\"",
+        [85, 8, 4, ""]
+      ]],
+      [94, 0, [
+        "        if self.host.name == \"codex\" and os.name == \"nt\":",
+        "            # Windows may serialize the worker environment for its WMI handoff.",
+        "            names = {\"SYSTEMROOT\", \"WINDIR\", \"COMSPEC\", \"PATH\", \"PATHEXT\",",
+        "                     \"HOME\", \"USERPROFILE\", \"APPDATA\", \"LOCALAPPDATA\", \"TEMP\", \"TMP\",",
+        "                     \"CODEX_HOME\", \"TOKENECONOMIZER_HOME\"}",
+        "            env = {key: value for key, value in env.items() if key.upper() in names}",
+        "            # Preserve validated session settings without serializing arbitrary variables.",
+        "            opts = (\"mode\", \"shadow\", \"microskills\", \"microskills_max_facts\",",
+        "                    \"microskills_max_tokens\", \"toolprune\", \"toolprune_evidence\",",
+        "                    \"toolprune_min_sessions\", \"toolprune_sessions\", \"toolprune_quiet_minutes\",",
+        "                    \"repomap\", \"repomap_tokens\", \"repomap_timeout\", \"history_import\",",
+        "                    \"loopguard\", \"loopguard_aggr\", \"vocabulary\")",
+        "            env.update({f\"TE_{key.upper()}\": str(getattr(self.config, key)).lower()",
+        "                        for key in opts})",
+        "            from .adapter import LiveAdapter",
+        "            from .denylist import CODEX_LIVE_CAPABILITIES",
+        "            protected = LiveAdapter(self.host, self.repo.root,",
+        "                                    protect=self.config.toolprune_protect).protected_tools()",
+        "            env[\"TE_TOOLPRUNE_PROTECT\"] = \",\".join(",
+        "                cap for cap in CODEX_LIVE_CAPABILITIES if cap in protected) or \",\"",
+        "            if (self.env.get(\"TOKENECONOMIZER_REPO\") and",
+        "                    re.fullmatch(r\"[a-z0-9._-]+(?::[0-9]+)?/[a-z0-9._/-]+\", self.repo.remote)):",
+        "                env[\"TOKENECONOMIZER_REPO\"] = \"https://\" + self.repo.remote"
+      ]],
+      [101, 0, [
+        "        if self.host.name == \"codex\" and os.name == \"nt\":",
+        "            cmd[1:3] = [\"-I\", \"-S\"]"
+      ]],
+      [102, 4, [
+        "        # A detached fold can outlive the checkout that launched it."
+      ]]
+    ],
+    "tokeneconomizer/lib/tokeneconomizer/plugin/controller.py": [
+      [8, 2, [
+        "                      in the background"
+      ]],
+      [33, 3, [
+        [33, 25, 10, ""],
+        [34, 19, 14, ""],
+        [35, 34, 0, ", local_codex_transcript"]
+      ]],
+      [76, 0, [
+        "        elif self.host.name == \"codex\" and \"transcript\" in s:",
+        "            tp = local_codex_transcript(s.pop(\"transcript\"))",
+        "            if tp:",
+        [75, 12, 0, "    "]
+      ]],
+      [154, 1, [
+        "        if (self.host.name not in sidecall.NO_SIDE_CALLS and pause and calls_a_model",
+        "                and not self.cfg.shadow"
+      ]],
+      [185, 5, []],
+      [212, 62, []],
+      [366, 3, []],
+      [373, 1, []],
+      [402, 2, [
+        "        if self.cfg.loopguard == \"off\" or self.p.get(\"stop_hook_active\"):"
+      ]],
+      [405, 15, [
+        112,
+        349,
+        "        if data:",
+        [352, 8, 0, "    "],
+        [411, 12, 4, ""],
+        [412, 12, 4, ""],
+        [414, 8, 4, ""],
+        "        if summary:",
+        [416, 12, 4, ""],
+        201,
+        584
+      ]],
+      [500, 2, []]
+    ],
+    "tokeneconomizer/lib/tokeneconomizer/plugin/fold.py": [
+      [34, 1, [
+        [34, 19, 0, "local_codex_transcript, "]
+      ]],
+      [91, 1, [
+        [91, 7, 0, "ctx.host.name != \"codex\" and "]
+      ]],
+      [389, 2, []],
+      [392, 11, []],
+      [433, 2, []],
+      [436, 2, [
+        "    return {\"proposal\": proposal, \"pending\": False, \"restored\": []}"
+      ]],
+      [475, 0, [
+        [225, 4, 0, "    "],
+        "            tp = local_codex_transcript(tp)"
+      ]],
+      [487, 0, [
+        225,
+        83
+      ]],
+      [568, 0, [
+        "    if ctx.host.name == \"codex\" and not ctx.host.safe_session_id(session_id):",
+        83
+      ]],
+      [596, 0, [
+        "            if ctx.host.name == \"codex\" and not imported:",
+        "                return None"
+      ]],
+      [681, 0, [
+        [225, 4, 0, "    "],
+        "            tp = local_codex_transcript(tp)",
+        "            if not tp or not os.path.isfile(tp):",
+        149
+      ]]
+    ],
+    "tokeneconomizer/lib/tokeneconomizer/plugin/hook.py": [
+      [32, 0, [
+        "    if host.name == \"codex\" and (host.is_subagent(payload)",
+        "                                  or not host.safe_session_id(host.session_id(payload))):",
+        37
+      ]]
+    ],
+    "tokeneconomizer/lib/tokeneconomizer/plugin/hosts.py": [
+      [50, 0, [
+        "from .paths import local_codex_transcript"
+      ]],
+      [165, 36, []],
+      [379, 1, [
+        "    # 2026-12-15); a PostToolUse hook's notice is not"
+      ]],
+      [383, 9, []],
+      [463, 20, []],
+      [517, 0, [
+        129,
+        "        return local_codex_transcript(super().transcript(p))",
+        "",
+        278,
+        "        if os.name == \"nt\" and isinstance(sid, str) and re.fullmatch(",
+        "                r\"(?:CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])\", sid, re.I):",
+        1020,
+        "        return super().safe_session_id(sid)",
+        "",
+        241,
+        "        \"\"\"Only fold a local rollout explicitly recorded for this Codex thread.\"\"\"",
+        "        path = local_codex_transcript(transcript_path)",
+        "        if not path:",
+        "            raise FoldLater",
+        505,
+        "            path = local_codex_transcript(os.path.realpath(path))",
+        "            if not path:",
+        "                raise FoldLater",
+        "            with open(path, encoding=\"utf-8-sig\") as handle:",
+        "                # The first nonempty record identifies Codex's rollout. Bound the header read",
+        "                # so a malformed file cannot delay every fold of this repository.",
+        "                for _ in range(3):",
+        "                    line = handle.readline(2 * 1024 * 1024)",
+        "                    if line.strip():",
+        "                        header = json.loads(line)",
+        [680, 20, 0, "    "],
+        784,
+        "                    raise FoldLater",
+        "            payload = header.get(\"payload\") if header.get(\"type\") == \"session_meta\" else None",
+        "            owner = (payload.get(\"id\") or payload.get(\"thread_id\")",
+        "                     if isinstance(payload, dict) else None)",
+        "        except (OSError, ValueError, AttributeError, RecursionError):",
+        "            raise FoldLater from None",
+        "        if owner != session_id:",
+        "            raise FoldLater",
+        "        return path",
+        ""
+      ]],
+      [542, 1, []],
+      [548, 4, []],
+      [554, 3, []],
+      [622, 1, []],
+      [631, 4, []],
+      [1152, 12, []],
+      [1314, 8, []],
+      [1324, 14, []],
+      [1383, 2, [
+        "        return trace.copilot_prompt_count(transcript_path)"
+      ]],
+      [1408, 67, []]
+    ],
+    "tokeneconomizer/lib/tokeneconomizer/plugin/judge.py": [
+      [66, 0, [
+        "    if ctx.host.name == \"codex\":",
+        58
+      ]]
+    ],
+    "tokeneconomizer/lib/tokeneconomizer/plugin/paths.py": [
+      [30, 0, [
+        "def local_codex_transcript(value):",
+        "    \"\"\"Return a syntactically local Codex rollout path without filesystem probes.\"\"\"",
+        "    if not isinstance(value, str) or not value.lower().endswith(\".jsonl\") or \"\\0\" in value:",
+        "        return \"\"",
+        "    if os.name == \"nt\":",
+        "        value = value.replace(\"/\", \"\\\\\")",
+        "        if re.match(r\"^\\\\\\\\\\?\\\\[A-Za-z]:\\\\\", value):",
+        "            value = value[4:]",
+        "        # Reject UNC, devices, drive-relative paths and alternate data streams.",
+        "        if not re.match(r\"^[A-Za-z]:\\\\\", value) or \":\" in value[2:]:",
+        "            return \"\"",
+        "    return os.path.normpath(value) if os.path.isabs(value) else \"\"",
+        "",
+        ""
+      ]],
+      [33, 1, [
+        [33, 87, 0, "-codex-windows"]
+      ]],
+      [92, 5, [
+        "            launchers[path] = head + ('unset TE_CORE_PATH\\n'",
+        "                                      'exec %s -I -S -X utf8 %s cli \"$@\"\\n') % tuple(",
+        "                shlex.quote(p.replace(\"\\\\\", \"/\")) for p in (sys.executable, bootstrap))"
+      ]]
+    ],
+    "tokeneconomizer/lib/tokeneconomizer/plugin/repos.py": [
+      [38, 1, [
+        [38, 20, 0, "local_codex_transcript, "]
+      ]],
+      [198, 1, [
+        [198, 32, 0, ", host=None"]
+      ]],
+      [203, 1, [
+        [203, 53, 0, ", host or rec.get(\"host\")"]
+      ]],
+      [211, 2, [
+        "def _transcript_of(rec, folded_entry, host=None):",
+        "    path = rec.get(\"transcript\") or (folded_entry or {}).get(\"transcript\") or \"\"",
+        "    return local_codex_transcript(path) if host == \"codex\" else path"
+      ]],
+      [257, 7, [
+        "    st.replace_lines(name, records)"
+      ]],
+      [385, 1, [
+        [385, 48, 0, ", os.path.basename(src.base)"]
+      ]],
+      [501, 1, [
+        [501, 60, 0, ", h"]
+      ]]
+    ],
+    "tokeneconomizer/lib/tokeneconomizer/plugin/sidecall.py": [
+      [849, 1, [
+        "# Codex uses the local loop backstop without nested model calls.",
+        "NO_SIDE_CALLS = frozenset({\"antigravity\", \"codex\"})"
+      ]],
+      [1168, 0, [
+        1197,
+        168
+      ]]
+    ],
+    "tokeneconomizer/lib/tokeneconomizer/plugin/store.py": [
+      [14, 0, [
+        "import errno"
+      ]],
+      [16, 0, [
+        "import tempfile"
+      ]],
+      [29, 1, [
+        "_FILE_RETRY_SECONDS = 1.0"
+      ]],
+      [50, 5, [
+        "def _windows_busy(exc):",
+        "    if not _WINDOWS:",
+        "        return False",
+        "    code = getattr(exc, \"winerror\", None)",
+        "    # os.replace exposes WinError; CRT open() and locking() can report only errno.",
+        "    return code in (5, 32, 33) or (code is None and exc.errno == errno.EACCES)",
+        "",
+        "",
+        "def _lock_busy(exc):",
+        "    return _windows_busy(exc) or exc.errno in (errno.EAGAIN, errno.EACCES, errno.EDEADLK)",
+        "",
+        "",
+        "def _retrying(call, deadline=None, busy=_windows_busy):",
+        "    \"\"\"Retry a sharing violation without replaying a write that may have reached disk.\"\"\"",
+        "    if deadline is None:",
+        "        # Bound the number of attempts as well as wall time when a file is busy.",
+        "        end = time.monotonic() + _FILE_RETRY_SECONDS"
+      ]],
+      [58, 3, [
+        "            except OSError as exc:",
+        "                remaining = end - time.monotonic()",
+        "                if remaining <= 0 or not busy(exc):",
+        "                    raise",
+        "                time.sleep(min(delay, remaining))",
+        [57, 8, 8, ""],
+        "    delay = 0.005",
+        "    while True:",
+        88,
+        [57, 12, 4, ""],
+        "        except OSError as exc:",
+        "            remaining = deadline - time.monotonic()",
+        "            if remaining <= 0 or not busy(exc):",
+        "                raise",
+        "            time.sleep(min(delay, remaining))",
+        "            delay = min(delay * 2, 0.05)"
+      ]],
+      [67, 0, [
+        [130, 0, 4, ""],
+        "def _locked_path(path, timeout):",
+        [138, 4, 4, ""],
+        "        yield True",
+        "        return",
+        "    deadline = time.monotonic() + timeout",
+        "    try:",
+        "        fh = _retrying(lambda: open(path, \"a+b\", buffering=0), deadline)",
+        "    except OSError as exc:",
+        "        if not _windows_busy(exc):",
+        "            raise",
+        "        yield False",
+        "        return",
+        "    with fh:",
+        88,
+        "            _retrying(lambda: _try_lock(fh), deadline, _lock_busy)",
+        "        except OSError as exc:",
+        "            if not _lock_busy(exc):",
+        "                raise",
+        "            yield False",
+        140,
+        88,
+        139,
+        101,
+        [157, 12, 4, ""],
+        "",
+        ""
+      ]],
+      [68, 1, [
+        [68, 24, 40, "atomic JSON documents and serialized JSONL append"]
+      ]],
+      [96, 1, [
+        "        fh = tempfile.NamedTemporaryFile(",
+        "            mode=\"w\", encoding=\"utf-8\", dir=os.path.dirname(target),",
+        "            prefix=\".state-\", suffix=\".tmp\", delete=False,",
+        "        )"
+      ]],
+      [98, 1, [
+        [98, 17, 36, ""]
+      ]],
+      [100, 1, [
+        [100, 21, 3, "fh.name"]
+      ]],
+      [103, 1, [
+        "                _retrying(lambda: os.unlink(fh.name))"
+      ]],
+      [108, 1, [
+        "    def append(self, name, record, *, timeout=10.0):",
+        94,
+        "        line = json.dumps(record, sort_keys=True) + \"\\n\"",
+        95,
+        "        # Callers may already hold a named lock such as fold. Use a separate lock",
+        "        # per log, held until close has flushed the entire record.",
+        "        deadline = time.monotonic() + timeout",
+        "        with _locked_path(f\"{target}.append.lock\", timeout) as got:",
+        "            if not got:",
+        "                raise TimeoutError(f\"could not acquire append lock for {target}\")",
+        "            with _retrying(lambda: open(target, \"a\", encoding=\"utf-8\"), deadline) as fh:",
+        "                fh.write(line)",
+        "",
+        "    def replace_lines(self, name, records):",
+        "        \"\"\"An explicit state migration can rewrite a log under the fold lock.",
+        "        Serialize it with appenders too. The regular usage path only appends.\"\"\""
+      ]],
+      [111, 2, [
+        "        with _locked_path(f\"{target}.append.lock\", 2.0) as got:",
+        "            if not got:",
+        "                raise TimeoutError(\"log busy during state migration\")",
+        "            f = tempfile.NamedTemporaryFile(mode=\"w\", encoding=\"utf-8\",",
+        "                dir=os.path.dirname(target), prefix=\".migration-\", suffix=\".tmp\", delete=False)",
+        56,
+        "                with f:",
+        "                    for row in records:",
+        "                        f.write(json.dumps(row, sort_keys=True) + \"\\n\")",
+        "                _replace(f.name, target)",
+        "            finally:",
+        "                with contextlib.suppress(FileNotFoundError):",
+        "                    _retrying(lambda: os.unlink(f.name))"
+      ]],
+      [118, 1, [
+        [118, 17, 38, "_retrying(lambda: open(self.path(name), encoding=\"utf-8\")"]
+      ]],
+      [126, 1, [
+        [104, 8, 4, ""]
+      ]],
+      [132, 5, [
+        "        \"\"\"Take an exclusive named lock and yield whether it was acquired in time.\"\"\""
+      ]],
+      [138, 16, [
+        "        with _locked_path(self.path(f\".{name}.lock\"), timeout) as got:"
+      ]],
+      [155, 4, []]
+    ],
+    "tokeneconomizer/lib/tokeneconomizer/plugin/winspawn.py": [
+      [57, 0, [
+        "    system_root = os.environ.get(\"SystemRoot\")",
+        "    if not system_root:",
+        76
+      ]],
+      [61, 1, [
+        [61, 58, 0, "\"-I\", \"-S\", "]
+      ]],
+      [66, 1, [
+        "        powershell = os.path.join(system_root,",
+        "                                  \"System32\", \"WindowsPowerShell\", \"v1.0\", \"powershell.exe\")",
+        "        done = subprocess.run([powershell, \"-NoProfile\", \"-NonInteractive\", \"-Command\", ps],"
+      ]]
+    ],
+    "tokeneconomizer/scripts/te_bootstrap.py": [
+      [112, 1, [
+        [112, 50, 0, "-codex-windows"]
+      ]],
+      [359, 1, [
+        "def core_path(bundled_only=False):"
+      ]],
+      [361, 1, [
+        "    bundled = os.path.join(plugin_root, \"lib\")",
+        "    if bundled_only:",
+        "        return bundled if os.path.isfile(os.path.join(",
+        "            bundled, \"tokeneconomizer\", \"plugin\", \"hook.py\")) else None",
+        "    for cand in ([os.environ.get(\"TE_CORE_PATH\"), bundled,"
+      ]],
+      [403, 1, [
+        "    bundled_only = os.name == \"nt\" and \"--host\" in rest and (",
+        "        rest[rest.index(\"--host\") + 1:][:1] == [\"codex\"])",
+        "    if bundled_only:",
+        "        os.environ.pop(\"TE_CORE_PATH\", None)",
+        "    core = core_path(bundled_only=bundled_only)",
+        "    if not core and bundled_only:",
+        391,
+        "            getattr(sys.stdin, \"buffer\", sys.stdin).read()",
+        393,
+        394,
+        "        sys.stderr.write(\"TokenEconomizer: bundled core not found\\n\")",
+        397
+      ]]
+    ]
+  }
+}

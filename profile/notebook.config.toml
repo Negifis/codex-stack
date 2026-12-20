@@ -1,0 +1,8 @@
+# Activate with -p notebook only after installing the CLI and signing in.
+[mcp_servers.notebooklm-mcp]
+command = "notebooklm-mcp"
+enabled = true
+[mcp_servers.notebooklm-mcp.env]
+NOTEBOOKLM_ALLOWED_FILE_DIRS = "{{CODEX_HOME}}/notebook-inbox"
+NOTEBOOKLM_DISABLED_GROUPS = "studio,research,sharing,automation"
+NOTEBOOKLM_DISABLED_TOOLS = "notebook_delete,source_delete,save_auth_tokens"
